@@ -14,6 +14,10 @@ import statsmodels.api as sm
 import statsmodels.formula.api as smf
 
 datos = pd.read_csv("datos/u5_secado_2k.csv").sort_values("corrida_std")
+niveles = {"temperatura": {60, 70}, "aire": {1.0, 2.0},
+           "grosor": {3, 5}, "pretratamiento": {"Sin", "Citrico"}}
+for col, esperados in niveles.items():
+    assert set(datos[col]) == esperados, f"niveles inesperados en {col}"
 X = pd.DataFrame({
     "A": np.where(datos["temperatura"] == 70, 1, -1),
     "B": np.where(datos["aire"] == 2.0, 1, -1),
@@ -42,6 +46,8 @@ print(ef.round(3))
 def lenth(ef, alfa=0.05):
     a = ef.abs().to_numpy()
     s0 = 1.5 * np.median(a)
+    if s0 == 0:
+        raise ValueError("la mitad o más de los efectos valen cero; el método no aplica")
     pse = 1.5 * np.median(a[a < 2.5 * s0])
     m = len(a)
     d = m / 3

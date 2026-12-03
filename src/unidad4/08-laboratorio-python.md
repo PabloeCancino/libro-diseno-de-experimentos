@@ -160,11 +160,12 @@ cm_lote = tabla.loc["C(lote)", "sum_sq"] / (a - 1)
 cm_e = m_fijo.mse_resid
 F0 = cm_lote / cm_e
 
-s2_tau = (cm_lote - cm_e) / n
+s2_tau = max((cm_lote - cm_e) / n, 0.0)   # una estimación negativa se reporta como 0
 rho = s2_tau / (s2_tau + cm_e)
 gl1, gl2 = a - 1, a * (n - 1)
 L = (F0 / st.f.ppf(0.975, gl1, gl2) - 1) / n
 U = (F0 / st.f.ppf(0.025, gl1, gl2) - 1) / n
+L, U = max(L, 0.0), max(U, 0.0)            # el cociente de varianzas no es negativo
 print(f"F0 = {F0:.2f}, sigma2_tau = {s2_tau:.4f}, sigma2 = {cm_e:.4f}")
 print(f"ICC = {rho:.3f}, IC 95 % [{L / (1 + L):.3f}, {U / (1 + U):.3f}]")
 ```

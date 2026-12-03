@@ -113,7 +113,7 @@ Cada cuadrado medio estima \\(\sigma^2\\) cuando su hipótesis nula es cierta, y
 
 ## 4.3.4 Ejemplo
 
-**Ejemplo 4.3 (Vitamina C en mango deshidratado).** Para estudiar la retención de vitamina C se cruzan tres temperaturas del aire de secado (55, 65 y 75 °C) con dos grosores de rebanada (3 y 5 mm). Cada combinación se corre tres veces, en orden aleatorio, y se mide el porcentaje de vitamina C retenido respecto de la fruta fresca (`datos/u4_vitc_temp_grosor.csv`):
+**Ejemplo 4.3 (Vitamina C en mango deshidratado).** Para estudiar la retención de vitamina C se cruzan tres temperaturas del aire de secado (55, 65 y 75 °C) con dos grosores de rebanada (3 y 5 mm). Cada combinación se corre tres veces, en orden aleatorio, y se mide el porcentaje de vitamina C retenido respecto de la fruta fresca (`datos/u4_vitc_temp_grosor.csv`; la columna `orden` registra el orden en que se ejecutaron las corridas):
 
 | Temperatura | 3 mm | 5 mm | \\(Y\_{i\cdot\cdot}\\) |
 |---|---|---|---|
