@@ -1,0 +1,17 @@
+dia,operador,metodo,letra,lote,tiempo
+1,1,Solar,A,α,10.4
+1,2,Conveccion,B,β,7.6
+1,3,Tunel,C,γ,7.8
+1,4,Infrarrojo,D,δ,6.5
+2,1,Conveccion,B,γ,7.7
+2,2,Solar,A,δ,8.3
+2,3,Infrarrojo,D,α,6.2
+2,4,Tunel,C,β,7.5
+3,1,Tunel,C,δ,7.9
+3,2,Infrarrojo,D,γ,6.3
+3,3,Solar,A,β,10.0
+3,4,Conveccion,B,α,9.1
+4,1,Infrarrojo,D,β,5.5
+4,2,Tunel,C,α,6.3
+4,3,Conveccion,B,δ,6.9
+4,4,Solar,A,γ,9.4
