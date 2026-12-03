@@ -53,7 +53,7 @@ Cada efecto tiene un grado de libertad. La fórmula del efecto generaliza la Def
 
 ## 4.4.3 Ejemplo
 
-**Ejemplo 4.4 (Pardeamiento del mango).** El oscurecimiento del mango durante el secado reduce su valor comercial. Se estudian tres factores con dos niveles: temperatura \\(T\\) (60 y 70 °C), grosor \\(G\\) (3 y 5 mm) y pretratamiento \\(P\\) (sin tratamiento o inmersión en ácido cítrico). El nivel alto de \\(P\\) es la inmersión. Con \\(n = 2\\) réplicas, las 16 corridas se hicieron en orden aleatorio y se midió un índice de pardeamiento, en el que valores mayores indican más oscurecimiento (`datos/u4_pardeamiento.csv`). Los totales de tratamiento son
+**Ejemplo 4.4 (Pardeamiento del mango).** El oscurecimiento del mango durante el secado reduce su valor comercial. Se estudian tres factores con dos niveles: temperatura \\(T\\) (60 y 70 °C), grosor \\(G\\) (3 y 5 mm) y pretratamiento \\(P\\) (sin tratamiento o inmersión en ácido cítrico). El nivel alto de \\(P\\) es la inmersión. Con \\(n = 2\\) réplicas, las 16 corridas se hicieron en orden aleatorio y se midió un índice de pardeamiento, en el que valores mayores indican más oscurecimiento (`datos/u4_pardeamiento.csv`, con el orden de ejecución en la columna `orden`). Los totales de tratamiento son
 
 | \\((1)\\) | \\(t\\) | \\(g\\) | \\(tg\\) | \\(p\\) | \\(tp\\) | \\(gp\\) | \\(tgp\\) |
 |---|---|---|---|---|---|---|---|
