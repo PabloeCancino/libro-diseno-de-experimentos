@@ -72,7 +72,7 @@ L = \frac{1}{n}\left(\frac{F\_0}{F\_{\alpha/2,\\,a-1,\\,a(n-1)}} - 1\right), \qq
 U = \frac{1}{n}\left(\frac{F\_0}{F\_{1-\alpha/2,\\,a-1,\\,a(n-1)}} - 1\right),
 \\]
 
-donde \\(F\_{\alpha/2,\\,\nu\_1,\\,\nu\_2}\\) denota el cuantil superior \\(\alpha/2\\).
+donde \\(F\_{\alpha/2,\\,\nu\_1,\\,\nu\_2}\\) denota el cuantil superior \\(\alpha/2\\). Si \\(L\\) o \\(U\\) resultan negativos, lo que ocurre cuando \\(F\_0\\) es pequeño, se reemplazan por cero, porque \\(\sigma\_\tau^2/\sigma^2\\) no puede ser negativo; el intervalo para \\(\rho\\) queda así dentro de \\([0, 1)\\).
 
 *Demostración.* Por el Teorema 4.3, con \\(\theta = \sigma\_\tau^2/\sigma^2\\), la variable \\(F\_0/(1 + n\theta)\\) tiene distribución \\(F\_{a-1,\\,a(n-1)}\\). Entonces
 
