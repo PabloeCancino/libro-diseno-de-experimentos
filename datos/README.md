@@ -13,3 +13,4 @@ Archivos CSV utilizados en los ejemplos, laboratorios y ejercicios del libro. El
 | `u4_pardeamiento.csv` | Ejemplo 4.4 (factorial 2³), laboratorio 4.8 |
 | `u4_mohos_empaque.csv` | Ejemplo 4.5 (conteos y transformación de Box–Cox), laboratorio 4.8 |
 | `u4_brix_lotes.csv` | Ejemplo 4.7 (efectos aleatorios), laboratorio 4.8 |
+| `u5_secado_2k.csv` | Ejemplos 5.1 y 5.2 (factorial 2⁴ sin réplicas y fracción un medio), laboratorio 5.3 |
