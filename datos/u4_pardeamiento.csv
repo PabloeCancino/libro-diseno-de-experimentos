@@ -1,0 +1,17 @@
+orden,temperatura,grosor,pretratamiento,pardeamiento
+7,60,3,Sin,16.4
+16,60,3,Sin,17.0
+12,60,3,Citrico,14.4
+11,60,3,Citrico,12.4
+10,60,5,Sin,19.1
+4,60,5,Sin,18.5
+1,60,5,Citrico,15.4
+8,60,5,Citrico,16.7
+13,70,3,Sin,28.4
+6,70,3,Sin,28.4
+3,70,3,Citrico,18.0
+5,70,3,Citrico,18.7
+15,70,5,Sin,29.1
+2,70,5,Sin,29.8
+14,70,5,Citrico,19.4
+9,70,5,Citrico,20.7

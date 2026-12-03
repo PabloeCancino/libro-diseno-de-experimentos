@@ -9,3 +9,7 @@ Archivos CSV utilizados en los ejemplos, laboratorios y ejercicios del libro. El
 | `u2_ej_germinacion.csv` | Ejercicio 11 de la Unidad 2 (diseño desbalanceado) |
 | `u3_mango_lotes.csv` | Ejemplo 3.1 (bloques completos al azar), laboratorio 3.4 |
 | `u3_mango_cuadro.csv` | Ejemplos 3.2 y 3.3 (cuadro latino y grecolatino), laboratorio 3.4 |
+| `u4_vitc_temp_grosor.csv` | Ejemplos 4.2 y 4.3 (factorial 3 × 2), laboratorio 4.8 |
+| `u4_pardeamiento.csv` | Ejemplo 4.4 (factorial 2³), laboratorio 4.8 |
+| `u4_mohos_empaque.csv` | Ejemplo 4.5 (conteos y transformación de Box–Cox), laboratorio 4.8 |
+| `u4_brix_lotes.csv` | Ejemplo 4.7 (efectos aleatorios), laboratorio 4.8 |
