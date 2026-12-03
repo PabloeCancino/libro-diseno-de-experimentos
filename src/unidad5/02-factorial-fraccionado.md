@@ -2,7 +2,7 @@
 
 ## 5.2.1 Motivación
 
-Un factorial \\(2^6\\) requiere 64 corridas y estima 63 efectos, de los cuales 42 son interacciones de tres o más factores que casi nunca interesan. Si se acepta el principio de esparcimiento de efectos, buena parte de esas corridas se gasta en estimar con precisión cantidades que se presumen nulas. Un **diseño fraccionado** corre solo una fracción \\(1/2^p\\) de los tratamientos, elegida de modo que los efectos principales y las interacciones dobles sigan siendo estimables, a cambio de confundirlos con interacciones de orden alto.
+Un factorial \\(2^6\\) requiere 64 corridas y estima 63 efectos, de los cuales 42 son interacciones de tres o más factores que casi nunca interesan. Si se acepta el principio de esparcimiento de efectos, buena parte de esas corridas se gasta en estimar con precisión cantidades que se presumen nulas. Un **diseño fraccionado** corre solo una fracción \\(1/2^p\\) de los tratamientos, elegida de modo que los efectos de interés queden confundidos solo con efectos que se suponen despreciables. Cuánto se puede separar depende de la **resolución** del diseño (Sección 5.2.3): en los de resolución V los efectos principales y las interacciones dobles quedan libres entre sí; en los de resolución IV los efectos principales quedan libres, pero las interacciones dobles se confunden unas con otras y solo se estiman sus sumas; en los de resolución III, los efectos principales se confunden con interacciones dobles.
 
 ## 5.2.2 La fracción un medio
 
