@@ -135,7 +135,7 @@ ER = \frac{4(1.437) + 5(3)(0.0954)}{19(0.0954)} = 3.96,
 
 de modo que un DCA habría necesitado cerca de cuatro veces más charolas.
 
-El cociente \\(CM\_B/CM\_E = 15.06\\) sugiere que los lotes realmente difieren, pero no debe interpretarse como una prueba \\(F\\) exacta: la aleatorización se hizo dentro de los bloques, no entre ellos. Basta como indicador de que el bloqueo fue útil.
+El cociente \\(CM\_B/CM\_E = 15.06\\) indica que los lotes realmente difieren. Bajo el modelo de la Definición 3.2, con bloques fijos y errores normales, ese cociente tiene distribución \\(F\_{b-1,\,(k-1)(b-1)}\\) cuando los efectos de bloque son nulos, de modo que la prueba existe como prueba del modelo. Lo que la aleatorización no respalda es una lectura causal: los tratamientos se asignaron al azar dentro de cada bloque, pero los lotes no se asignaron al azar a nada, y una diferencia entre ellos puede deberse a cualquier cosa que distinga a un lote de otro. Por eso el cociente se usa sobre todo como indicador de que el bloqueo fue útil.
 
 ## 3.1.6 Observaciones
 

@@ -78,6 +78,7 @@ print(sm.stats.anova_lm(modelo_inc, typ=2).round(4))
 
 ```python
 cuadro = pd.read_csv("datos/u3_mango_cuadro.csv")
+assert set(cuadro["metodo"]) == set(orden), "etiquetas de método inesperadas"
 print(cuadro.pivot(index="dia", columns="operador", values="letra"))
 
 latino = smf.ols("tiempo ~ C(metodo) + C(dia) + C(operador)", data=cuadro).fit()
@@ -93,17 +94,19 @@ Observe que la suma de cuadrados del método es la misma en los dos modelos: es 
 
 ```python
 def cuadrado_latino_aleatorio(p, rng):
+    if not 2 <= p <= 26:
+        raise ValueError("el orden debe estar entre 2 y 26")
     base = np.array([[(i + j) % p for j in range(p)] for i in range(p)])  # cíclico
     base = base[rng.permutation(p), :]          # permuta renglones
     base = base[:, rng.permutation(p)]          # permuta columnas
-    letras = np.array(list("ABCDEFGHIJ"[:p]))[rng.permutation(p)]
+    letras = np.array(list("ABCDEFGHIJKLMNOPQRSTUVWXYZ"[:p]))[rng.permutation(p)]
     return letras[base]
 
 rng = np.random.default_rng(264)
 print(cuadrado_latino_aleatorio(5, rng))
 ```
 
-Este procedimiento parte de un cuadrado cíclico, así que no produce con igual probabilidad todos los cuadrados latinos de orden \\(p\\); para los fines del curso es suficiente.
+Este procedimiento parte siempre del cuadrado cíclico, así que solo alcanza los cuadrados que se obtienen de él permutando renglones, columnas y símbolos, y no todos los cuadrados latinos de orden \\(p\\) (Sección 3.2.2). Para los fines del curso es suficiente; para orden 4 se puede partir de uno de los cuatro cuadrados estándar elegido al azar.
 
 ## 3.4.5 Práctica de laboratorio
 
