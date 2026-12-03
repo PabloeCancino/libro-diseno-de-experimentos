@@ -21,7 +21,7 @@ Cada método (A = solar, B = convección, C = túnel, D = infrarrojo) se procesa
 
 ## 3.2.2 Aleatorización
 
-Para orden 4 existen 576 cuadrados latinos distintos. La aleatorización consiste en elegir uno al azar, lo que en la práctica se hace partiendo de un cuadrado estándar (con la primera fila y la primera columna en orden alfabético), permutando al azar sus renglones, luego sus columnas, y asignando al azar los tratamientos a las letras.
+Para orden 4 existen 576 cuadrados latinos distintos. La aleatorización consiste en elegir uno al azar. En la práctica se elige al azar uno de los cuadrados **estándar** (con la primera fila y la primera columna en orden alfabético; hay cuatro de orden 4, Ejercicio 6), se permutan al azar sus renglones y luego sus columnas, y se asignan al azar los tratamientos a las letras. Todo cuadrado latino se obtiene de algún cuadrado estándar permutando renglones y columnas, de modo que así cualquiera de los 576 puede resultar elegido. Si se parte siempre del mismo cuadrado estándar, solo se alcanza una parte de ellos.
 
 ## 3.2.3 Modelo y análisis
 
