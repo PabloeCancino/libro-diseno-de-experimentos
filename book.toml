@@ -1,0 +1,29 @@
+[book]
+title = "Diseño de Experimentos"
+authors = ["Pablo Eduardo Cancino Marentes"]
+description = "Libro de acompañamiento (estudio y actividades) de Diseño de Experimentos para la Licenciatura en Matemáticas, basado en el programa de la unidad de aprendizaje CBIMAT-264 de la Universidad Autónoma de Nayarit."
+language = "es"
+src = "src"
+
+[build]
+build-dir = "book"
+create-missing = false
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+mathjax-support = true
+git-repository-url = "https://github.com/PabloeCancino/libro-diseno-de-experimentos"
+site-url = "/libro-diseno-de-experimentos/"
+
+[output.html.search]
+enable = true
+limit-results = 20
+use-boolean-and = true
+
+[output.html.fold]
+enable = true
+level = 1
+
+[output.html.print]
+enable = true
