@@ -20,6 +20,9 @@ from statsmodels.stats.multicomp import pairwise_tukeyhsd
 datos = pd.read_csv("datos/u2_deshidratado_mango.csv")
 orden = ["Solar", "Conveccion", "Tunel", "Infrarrojo"]
 datos["metodo"] = pd.Categorical(datos["metodo"], categories=orden)
+# Una etiqueta escrita distinto (por ejemplo "solar") se volvería NaN y la fila
+# quedaría fuera del análisis sin aviso; por eso se verifica:
+assert datos["metodo"].notna().all(), "Hay etiquetas de tratamiento fuera de 'orden'"
 
 resumen = datos.groupby("metodo", observed=True)["humedad"].agg(
     n="count", total="sum", media="mean", desv_est="std")
@@ -82,7 +85,10 @@ print(dunnett.confidence_interval())
 datos["ajustado"] = modelo.fittedvalues
 datos["residuo"] = modelo.resid
 cme = modelo.mse_resid
-datos["res_est"] = datos["residuo"] / np.sqrt(cme)
+n_i = datos.groupby("metodo", observed=True)["humedad"].transform("count")
+datos["res_stud"] = datos["residuo"] / np.sqrt(cme * (1 - 1 / n_i))
+print("Residuos estudentizados en [", datos["res_stud"].min().round(2), ",",
+      datos["res_stud"].max().round(2), "]")
 
 fig, ejes = plt.subplots(1, 3, figsize=(13, 4))
 sm.qqplot(datos["residuo"], line="s", ax=ejes[0])
@@ -92,7 +98,8 @@ ejes[1].axhline(0, color="gray", linestyle="--")
 ejes[1].set_xlabel("Valor ajustado")
 ejes[1].set_ylabel("Residuo")
 ejes[1].set_title("Residuos contra ajustados")
-ejes[2].plot(range(1, len(datos) + 1), datos["residuo"], marker="o")
+por_orden = datos.sort_values("corrida")
+ejes[2].plot(por_orden["corrida"], por_orden["residuo"], marker="o")
 ejes[2].axhline(0, color="gray", linestyle="--")
 ejes[2].set_xlabel("Orden de la corrida")
 ejes[2].set_title("Residuos contra orden")
@@ -105,7 +112,7 @@ print("Levene:      ", st.levene(*grupos, center="mean"))
 print("Kruskal-Wallis:", st.kruskal(*grupos))
 ```
 
-En este archivo las filas están ordenadas por método, no por orden de ejecución. En un experimento real, el archivo debe incluir una columna con el orden aleatorio de las corridas para que la tercera gráfica tenga sentido.
+La columna `corrida` del archivo registra el orden aleatorio en que se procesaron las charolas; la tercera gráfica la usa para revisar la independencia. Las filas del archivo están agrupadas por método, por lo que graficar contra el número de fila no tendría sentido.
 
 ## 2.5.5 Tamaño de muestra
 

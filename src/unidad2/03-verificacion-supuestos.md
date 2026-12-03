@@ -4,7 +4,7 @@ La validez de la prueba \\(F\\) y de las comparaciones múltiples descansa en lo
 
 **Definición 2.7 (Residuo).** El *residuo* de la observación \\(Y\_{ij}\\) es \\(e\_{ij} = Y\_{ij} - \hat{Y}\_{ij}\\), donde \\(\hat{Y}\_{ij} = \hat{\mu} + \hat{\tau}\_i = \bar{Y}\_{i\cdot}\\) es el valor ajustado. En el DCA, \\(e\_{ij} = Y\_{ij} - \bar{Y}\_{i\cdot}\\).
 
-Los residuos suman cero dentro de cada tratamiento y \\(\sum\_i\sum\_j e\_{ij}^2 = SC\_E\\). Conviene trabajar también con los **residuos estandarizados** \\(d\_{ij} = e\_{ij}/\sqrt{CM\_E}\\); si el modelo es correcto, aproximadamente el 95 % de ellos cae en \\([-2, 2]\\) y valores fuera de \\([-3, 3]\\) señalan posibles datos atípicos.
+Los residuos suman cero dentro de cada tratamiento y \\(\sum\_i\sum\_j e\_{ij}^2 = SC\_E\\). Conviene trabajar también con los **residuos estandarizados** \\(d\_{ij} = e\_{ij}/\sqrt{CM\_E}\\); si el modelo es correcto, aproximadamente el 95 % de ellos cae en \\([-2, 2]\\) y valores fuera de \\([-3, 3]\\) señalan posibles datos atípicos. Como \\(\text{Var}(e\_{ij}) = \sigma^2(1 - 1/n\_i)\\), una versión más precisa son los **residuos estudentizados** \\(r\_{ij} = e\_{ij}/\sqrt{CM\_E(1 - 1/n\_i)}\\); con \\(n\_i = 6\\) el factor de corrección es \\(\sqrt{5/6} \approx 0.91\\), y la diferencia solo importa con pocas réplicas.
 
 La verificación combina **gráficas**, que muestran el tipo de desviación, y **pruebas formales**, que cuantifican la evidencia. Las gráficas son la herramienta principal; las pruebas complementan.
 
@@ -32,7 +32,7 @@ que bajo \\(H\_0\\) tiene distribución aproximada \\(\chi^2\_{k-1}\\). Es muy s
 
 ## 2.3.3 Independencia
 
-La independencia es el supuesto más importante y el que no se corrige después: se garantiza con la aleatorización durante el diseño. Para verificarla se grafican los **residuos contra el orden de las corridas**. Una tendencia (los residuos crecen con el tiempo) o rachas largas de residuos del mismo signo indican que alguna variable cambió durante el experimento, como el desgaste de un equipo o la fatiga de un operador.
+La independencia es el supuesto más importante y el que no se corrige después. Se protege durante el diseño, con la aleatorización y con la aplicación independiente del tratamiento a cada unidad, aunque la aleatorización sola no elimina dependencias estructurales como las submuestras o las mediciones repetidas sobre una misma unidad. Para verificarla se grafican los **residuos contra el orden de las corridas**. Una tendencia (los residuos crecen con el tiempo) o rachas largas de residuos del mismo signo indican que alguna variable cambió durante el experimento, como el desgaste de un equipo o la fatiga de un operador.
 
 ## 2.3.4 Aplicación al ejemplo
 

@@ -10,7 +10,7 @@
 
 ## Bloque B: Principios básicos
 
-6. Demuestre que si \\(Y\_1, \dots, Y\_n\\) son independientes con varianza \\(\sigma^2\\), entonces \\(S^2 = \frac{1}{n-1}\sum\_{j=1}^n (Y\_j - \bar{Y})^2\\) es un estimador insesgado de \\(\sigma^2\\). ¿Por qué este resultado exige réplicas?
+6. Demuestre que si \\(Y\_1, \dots, Y\_n\\) son independientes con la misma media \\(\mu\\) y varianza \\(\sigma^2\\), entonces \\(S^2 = \frac{1}{n-1}\sum\_{j=1}^n (Y\_j - \bar{Y})^2\\) es un estimador insesgado de \\(\sigma^2\\). ¿Por qué este resultado exige réplicas?
 7. La desviación estándar de la humedad residual entre charolas tratadas igual es \\(\sigma = 0.6\\) puntos porcentuales. ¿Cuántas réplicas por tratamiento se necesitan para que el error estándar de la diferencia entre dos medias sea a lo más 0.25?
 8. Calcule el número de asignaciones posibles al repartir 15 unidades entre 3 tratamientos con 5 unidades cada uno. Compárelo con el número de asignaciones si las réplicas son 4, 5 y 6.
 9. En la Proposición 1.4, ¿qué ocurre con la varianza de \\(D\_j\\) si \\(\rho < 0\\)? Interprete el resultado: ¿cuándo sería contraproducente formar bloques?
@@ -19,7 +19,7 @@
 ## Bloque C: Planeación y selección de diseños
 
 11. Redacte la planeación (pasos 1 a 5 de la Sección 1.3) de un experimento para comparar el rendimiento de cuatro variedades de maíz en una parcela que presenta un gradiente de fertilidad de norte a sur.
-12. Para cada situación, indique qué diseño de la Sección 1.6 elegiría y por qué: (a) comparar cinco marcas de llantas en el desgaste, usando cinco automóviles y cuatro posiciones de la llanta en cada uno; (b) identificar cuáles de siete variables de una máquina inyectora afectan el peso de una pieza, con presupuesto para 16 corridas; (c) comparar tres analgésicos en el tiempo de alivio del dolor, con pacientes que llegan uno a uno a una clínica.
+12. Para cada situación, indique qué diseño de la Sección 1.6 elegiría y por qué: (a) comparar cuatro marcas de llantas en el desgaste, usando cuatro automóviles y las cuatro posiciones de la llanta en cada uno; (b) identificar cuáles de siete variables de una máquina inyectora afectan el peso de una pieza, con presupuesto para 16 corridas; (c) comparar tres analgésicos en el tiempo de alivio del dolor, con pacientes que llegan uno a uno a una clínica.
 13. Busque un artículo de investigación de su interés que reporte un experimento. Identifique el objetivo, los factores, la respuesta, el diseño utilizado y la forma en que se aleatorizó. ¿Detecta alguna debilidad?
 
 ## Bloque D: Reactivos de opción múltiple

@@ -22,7 +22,7 @@ Una segunda clasificación atiende a cuántas fuentes de variación ajenas a los
 - **Ninguna:** diseño completamente al azar (Unidad 2). Toda la aleatorización es libre.
 - **Una:** diseño en bloques completos al azar (Sección 3.1). Se aleatoriza dentro de cada bloque.
 - **Dos:** diseño en cuadro latino (Sección 3.2). Los tratamientos se acomodan en renglones y columnas.
-- **Tres:** diseño en cuadro grecolatino (Sección 3.3).
+- **Tres:** diseño en cuadro grecolatino (Sección 3.3). Las letras griegas pueden representar un tercer factor de bloque o, si interesa estudiarlo, un segundo factor de tratamiento.
 
 ## 1.6.3 Criterios de selección
 

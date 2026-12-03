@@ -26,6 +26,8 @@ Y\_{ij} = \mu + \tau\_i + \varepsilon\_{ij}, \qquad i = 1, \dots, k, \quad j = 1
 
 donde \\(\mu\\) es la media global, \\(\tau\_i\\) es el efecto del tratamiento \\(i\\), con la restricción \\(\sum\_{i=1}^k n\_i \tau\_i = 0\\), y los errores \\(\varepsilon\_{ij}\\) son variables aleatorias independientes con distribución \\(\mathcal{N}(0, \sigma^2)\\).
 
+En un diseño balanceado la restricción equivale a \\(\sum\_i \tau\_i = 0\\) y \\(\mu\\) es el promedio simple de las \\(\mu\_i\\), como en la Sección 1.2.4. Con \\(n\_i\\) distintos, \\(\mu = \sum\_i n\_i\mu\_i/N\\) es el promedio ponderado por el número de réplicas; esta convención simplifica los cálculos y no altera la hipótesis \\(H\_0\\), que en ambos casos afirma que todas las \\(\mu\_i\\) son iguales.
+
 El modelo es de **efectos fijos** porque los \\(k\\) tratamientos fueron elegidos deliberadamente y las conclusiones se refieren solo a ellos. Si los tratamientos fueran una muestra aleatoria de una población grande de tratamientos posibles, el modelo sería de **efectos aleatorios** (Sección 4.7).
 
 Bajo el modelo, \\(Y\_{ij} \sim \mathcal{N}(\mu\_i, \sigma^2)\\) con \\(\mu\_i = \mu + \tau\_i\\). La hipótesis de que los tratamientos no difieren se escribe de dos formas equivalentes:

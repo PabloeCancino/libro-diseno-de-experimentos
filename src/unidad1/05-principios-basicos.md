@@ -29,7 +29,7 @@ El corolario muestra que la precisión mejora con rendimientos decrecientes: par
 La aleatorización cumple dos funciones:
 
 1. **Protege contra sesgos.** Si las seis charolas del método solar se procesaran todas el lunes y las del infrarrojo el viernes, una diferencia de humedad ambiental entre esos días se confundiría con el efecto del método. Al aleatorizar, las variables no controladas se reparten al azar entre los tratamientos y, en promedio, no favorecen a ninguno.
-2. **Justifica el modelo probabilístico.** Los procedimientos de inferencia suponen que los errores son variables aleatorias independientes. La aleatorización hace razonable ese supuesto aun cuando existan fuentes de variación desconocidas.
+2. **Justifica el modelo probabilístico.** Los procedimientos de inferencia suponen que los errores son variables aleatorias independientes. Cuando cada unidad recibe su tratamiento y se mide de manera independiente, la aleatorización hace razonable ese supuesto aun cuando existan fuentes de variación desconocidas. No corrige, en cambio, las dependencias que impone la estructura del experimento, como varias mediciones sobre la misma unidad o unidades que comparten un mismo equipo; esas se tratan con el diseño (bloques, submuestras) y con el modelo de análisis adecuado.
 
 **Proposición 1.3.** En un experimento con \\(k\\) tratamientos y \\(n\\) réplicas de cada uno sobre \\(N = kn\\) unidades distintas, el número de asignaciones distintas de tratamientos a unidades es
 
