@@ -16,7 +16,7 @@ El libro sigue el temario oficial de la unidad de aprendizaje:
 4. **Unidad 4. Diseños factoriales.** La experimentación factorial frente a la estrategia de mover un factor a la vez, los diseños de dos y tres factores con sus interacciones, las transformaciones para estabilizar la varianza, el diseño factorial general y los modelos de efectos aleatorios con la estimación de componentes de varianza.
 5. **Unidad 5 (complementaria). Diseños factoriales \\(2^k\\) y fraccionados.** El programa incluye entre sus saberes reconocer el diseño factorial \\(2^k\\) y construir diseños fraccionados para optimizar recursos; esta unidad los desarrolla como cierre del curso.
 
-Cada unidad termina con un laboratorio en Python que reproduce los análisis del texto con `pandas`, `SciPy` y `statsmodels`, y con un bloque de ejercicios. Cierran la obra un auto-examen semestral y cuatro apéndices: tablas estadísticas, una guía rápida de Python para el diseño de experimentos, un banco de reactivos resueltos alineado con los contenidos del curso y una bibliografía comentada.
+Las unidades 2 a 5 terminan con un laboratorio en Python que reproduce los análisis del texto con `pandas`, `SciPy` y `statsmodels`, y todas cierran con un bloque de ejercicios. Cierran la obra un auto-examen semestral y cuatro apéndices: tablas estadísticas, una guía rápida de Python para el diseño de experimentos, un banco de reactivos resueltos alineado con los contenidos del curso y una bibliografía comentada.
 
 ## A quién está dirigido
 
