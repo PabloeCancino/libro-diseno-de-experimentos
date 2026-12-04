@@ -16,12 +16,6 @@ Esta bibliografía reúne las obras del programa de la unidad de aprendizaje CBI
 - **Salas, V.** (2018). *Diseño de experimentos con software estadístico*.
   *Comentario:* Enfocado en la ejecución de los análisis con paquetes estadísticos. Sirve como contraste con los laboratorios en Python de este libro.
 
-- **Levin, R. I. y Rubin, D. S.** (2004). *Estadística para administración y economía* (7a ed.). Pearson Educación.
-  *Comentario:* Repaso accesible de inferencia básica (pruebas de hipótesis, distribuciones t, F y ji cuadrada) para quien necesite reforzar los prerrequisitos de la Unidad 2.
-
-- **Mason, R. D.** (2003). *Estadística para administración y economía* (10a ed.). Alfaomega.
-  *Comentario:* Cumple la misma función de repaso que el anterior; su capítulo de análisis de varianza ofrece ejemplos sencillos para una primera lectura.
-
 ## D.2 Obras clásicas y de consulta avanzada
 
 - **Fisher, R. A.** (1935). *The Design of Experiments*. Oliver and Boyd.
