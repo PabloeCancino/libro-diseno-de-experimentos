@@ -42,16 +42,40 @@ Esta bibliografía reúne las obras del programa de la unidad de aprendizaje CBI
 - **Kuehl, R. O.** (2001). *Diseño de experimentos: principios estadísticos de diseño y análisis de investigación* (2a ed.). Thomson Learning.
   *Comentario:* Texto en español con ejemplos de ciencias biológicas y agronómicas, cercanos al ejemplo conductor de este libro. Buen tratamiento de los diseños de bloques y de los modelos con efectos aleatorios.
 
+- **Searle, S. R. y Gruber, M. H. J.** (2017). *Linear Models* (2a ed.). Wiley.
+  *Comentario:* Tratado de modelos lineales con matrices de rango incompleto, funciones estimables, formas cuadráticas y el teorema de Cochran. Es la referencia para profundizar en la Sección 2.5.
+
+- **Myers, R. H., Montgomery, D. C. y Anderson-Cook, C. M.** (2016). *Response Surface Methodology: Process and Product Optimization Using Designed Experiments* (4a ed.). Wiley.
+  *Comentario:* La obra de referencia sobre superficie de respuesta. Desarrolla lo que la Sección 5.3 solo introduce: diseños de Box-Behnken, optimalidad, respuestas múltiples y experimentos con mezclas.
+
+- **Anderson, T. W.** (2003). *An Introduction to Multivariate Statistical Analysis* (3a ed.). Wiley.
+  *Comentario:* Texto clásico y riguroso de análisis multivariado. Contiene las demostraciones sobre la distribución de Wishart y la lambda de Wilks que el Apéndice E acepta sin prueba.
+
+- **Johnson, R. A. y Wichern, D. W.** (2007). *Applied Multivariate Statistical Analysis* (6a ed.). Pearson.
+  *Comentario:* Tratamiento aplicado del MANOVA, con ejemplos resueltos y una discusión clara de los cuatro estadísticos de prueba.
+
 ## D.3 Artículos citados en el texto
 
 - **Box, G. E. P. y Cox, D. R.** (1964). An analysis of transformations. *Journal of the Royal Statistical Society, Series B*, 26(2), 211–252.
-  *Comentario:* Artículo original de la transformación de la Sección 4.5.2.
+  *Comentario:* Artículo original de la transformación de la Sección 2.3.7.
+
+- **Box, G. E. P. y Hunter, J. S.** (1957). Multi-factor experimental designs for exploring response surfaces. *The Annals of Mathematical Statistics*, 28(1), 195–241.
+  *Comentario:* Define la rotabilidad y da el criterio de momentos que se usa en la Proposición 5.5.
+
+- **Box, G. E. P. y Wilson, K. B.** (1951). On the experimental attainment of optimum conditions. *Journal of the Royal Statistical Society, Series B*, 13(1), 1–45.
+  *Comentario:* Artículo fundador de la metodología de superficie de respuesta, con la trayectoria de máximo ascenso y el diseño central compuesto.
 
 - **Daniel, C.** (1959). Use of half-normal plots in interpreting factorial two-level experiments. *Technometrics*, 1(4), 311–341.
   *Comentario:* Origen de la gráfica seminormal de la Sección 5.1.3.
 
 - **Lenth, R. V.** (1989). Quick and easy analysis of unreplicated factorials. *Technometrics*, 31(4), 469–473.
   *Comentario:* Propone el pseudoerror estándar que se usa en el Ejemplo 5.1. Es breve y muy legible.
+
+- **McKeon, J. J.** (1974). F approximations to the distribution of Hotelling's \\(T\_0^2\\). *Biometrika*, 61(2), 381–383.
+  *Comentario:* Aproximación \\(F\\) para la traza de Hotelling-Lawley que usa `statsmodels` (Apéndice E).
+
+- **Pillai, K. C. S. y Samson, P.** (1959). On Hotelling's generalization of \\(T^2\\). *Biometrika*, 46(1/2), 160–168.
+  *Comentario:* Origen de la aproximación \\(F\\) para la traza de Hotelling-Lawley que reporta R (Apéndice E).
 
 - **Tukey, J. W.** (1949). One degree of freedom for non-additivity. *Biometrics*, 5(3), 232–242.
   *Comentario:* La prueba de no aditividad mencionada en la Sección 4.3.6.
@@ -60,6 +84,9 @@ Esta bibliografía reúne las obras del programa de la unidad de aprendizaje CBI
 
 - **Seabold, S. y Perktold, J.** (2010). Statsmodels: Econometric and statistical modeling with Python. *Proceedings of the 9th Python in Science Conference*, 92–96.
   *Comentario:* Referencia de la biblioteca que ajusta los modelos de todos los laboratorios. Su documentación en línea describe las fórmulas, `anova_lm` y `mixedlm`.
+
+- **R Core Team** (2024). *R: A Language and Environment for Statistical Computing*. R Foundation for Statistical Computing.
+  *Comentario:* Lenguaje usado en el ejemplo del Apéndice E; las funciones `manova` y `summary.manova` forman parte de su instalación básica.
 
 - **Virtanen, P. et al.** (2020). SciPy 1.0: Fundamental algorithms for scientific computing in Python. *Nature Methods*, 17, 261–272.
   *Comentario:* Referencia de `scipy.stats`, de donde provienen las distribuciones, las pruebas de supuestos y las tablas del Apéndice A.

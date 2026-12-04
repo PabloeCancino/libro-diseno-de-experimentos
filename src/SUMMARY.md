@@ -20,9 +20,11 @@
 
 - [2.1 Diseño completamente al azar y ANOVA](unidad2/01-dca-anova.md)
 - [2.2 Comparaciones o pruebas de rango múltiples](unidad2/02-comparaciones-multiples.md)
-- [2.3 Verificación de los supuestos del modelo](unidad2/03-verificacion-supuestos.md)
+- [2.3 Verificación de los supuestos del modelo y transformaciones](unidad2/03-verificacion-supuestos.md)
 - [2.4 Elección del tamaño de la muestra](unidad2/04-tamano-muestra.md)
-- [2.5 Laboratorio: ANOVA de un factor con Python](unidad2/05-laboratorio-python.md)
+- [2.5 El análisis de varianza como modelo lineal](unidad2/05-modelo-lineal.md)
+- [2.6 Modelo de efectos aleatorios con un factor](unidad2/06-efectos-aleatorios.md)
+- [2.7 Laboratorio: ANOVA de un factor con Python](unidad2/07-laboratorio-python.md)
 - [Ejercicios y proyectos de la Unidad 2](unidad2/ejercicios.md)
 
 # Unidad 3. Diseños de bloques
@@ -39,21 +41,22 @@
 - [4.2 Experimentación factorial frente a mover un factor a la vez](unidad4/02-factorial-vs-un-factor.md)
 - [4.3 Diseños factoriales con dos factores](unidad4/03-dos-factores.md)
 - [4.4 Diseños factoriales con tres factores](unidad4/04-tres-factores.md)
-- [4.5 Transformaciones para estabilizar la varianza](unidad4/05-transformaciones.md)
-- [4.6 Diseño factorial general](unidad4/06-factorial-general.md)
-- [4.7 Modelos de efectos aleatorios](unidad4/07-efectos-aleatorios.md)
-- [4.8 Laboratorio: diseños factoriales con Python](unidad4/08-laboratorio-python.md)
+- [4.5 Diseño factorial general](unidad4/05-factorial-general.md)
+- [4.6 Modelos aleatorios y mixtos con dos factores](unidad4/06-modelos-aleatorios-mixtos.md)
+- [4.7 Laboratorio: diseños factoriales con Python](unidad4/07-laboratorio-python.md)
 - [Ejercicios y proyectos de la Unidad 4](unidad4/ejercicios.md)
 
-# Unidad 5. Diseños factoriales 2ᵏ y fraccionados (complementaria)
+# Unidad 5. Diseños factoriales 2ᵏ, fraccionados y superficie de respuesta (complementaria)
 
 - [5.1 Diseños factoriales 2ᵏ](unidad5/01-factorial-2k.md)
 - [5.2 Diseños factoriales fraccionados 2ᵏ⁻ᵖ](unidad5/02-factorial-fraccionado.md)
-- [5.3 Laboratorio: cribado de factores con Python](unidad5/03-laboratorio-python.md)
+- [5.3 Introducción a la metodología de superficie de respuesta](unidad5/03-superficie-respuesta.md)
+- [5.4 Laboratorio: cribado de factores y superficie de respuesta con Python](unidad5/04-laboratorio-python.md)
 - [Ejercicios y proyectos de la Unidad 5](unidad5/ejercicios.md)
 
-# Preparación para el Examen Final
+# Evaluación del curso
 
+- [Proyecto integrador](evaluacion/proyecto-integrador.md)
 - [Auto-examen semestral](evaluacion/autoexamen-semestral.md)
 
 ---
@@ -64,3 +67,4 @@
 - [B. Guía rápida de Python para el diseño de experimentos](apendices/b-guia-python-doe.md)
 - [C. Banco de reactivos resueltos (CBIMAT-264)](apendices/c-banco-reactivos.md)
 - [D. Bibliografía comentada](apendices/d-bibliografia.md)
+- [E. Extensión opcional: análisis multivariado de varianza (MANOVA)](apendices/e-manova.md)

@@ -13,11 +13,11 @@ Disponible para lectura en línea en:
 ## Estructura del libro
 
 - **Unidad 1.** Introducción al diseño de experimentos (definiciones básicas, etapas, consideraciones prácticas, principios de aleatorización, replicación y bloqueo, clasificación y selección de diseños).
-- **Unidad 2.** Experimentos con un solo factor (diseño completamente al azar y ANOVA, comparaciones múltiples, verificación de supuestos, tamaño de muestra, laboratorio en Python).
+- **Unidad 2.** Experimentos con un solo factor (diseño completamente al azar y ANOVA, comparaciones múltiples, verificación de supuestos y transformaciones, tamaño de muestra, el ANOVA como modelo lineal y teorema de Cochran, efectos aleatorios con un factor, laboratorio en Python).
 - **Unidad 3.** Diseños de bloques (bloques completos al azar, cuadro latino, cuadro grecolatino, laboratorio en Python).
-- **Unidad 4.** Diseños factoriales (factorial frente a un factor a la vez, dos y tres factores, transformaciones, factorial general, efectos aleatorios, laboratorio en Python).
-- **Unidad 5 (complementaria).** Diseños factoriales \(2^k\) y fraccionados \(2^{k-p}\).
-- **Evaluación y apéndices.** Auto-examen semestral, tablas estadísticas, guía rápida de Python, banco de reactivos resueltos y bibliografía comentada.
+- **Unidad 4.** Diseños factoriales (factorial frente a un factor a la vez, dos y tres factores, factorial general, modelos aleatorios y mixtos, laboratorio en Python).
+- **Unidad 5 (complementaria).** Diseños factoriales \(2^k\), fraccionados \(2^{k-p}\) e introducción a la superficie de respuesta.
+- **Evaluación y apéndices.** Proyecto integrador, auto-examen semestral, tablas estadísticas, guía rápida de Python, banco de reactivos resueltos, bibliografía comentada y un apéndice opcional de MANOVA con ejemplos en Python y R.
 
 ## Estructura del repositorio
 

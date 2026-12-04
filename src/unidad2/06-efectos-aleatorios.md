@@ -1,14 +1,14 @@
-# 4.7 Modelos con efectos aleatorios
+# 2.6 Modelo de efectos aleatorios con un factor
 
-## 4.7.1 Factores fijos y factores aleatorios
+## 2.6.1 Factores fijos y factores aleatorios
 
-Hasta ahora los niveles de cada factor se eligieron deliberadamente y las conclusiones se refieren solo a ellos: los cuatro métodos de secado, las tres temperaturas. Un factor así es **fijo**. En otros problemas los niveles que se observan son una muestra aleatoria de una población grande de niveles posibles, y el interés está en esa población. Si se eligen al azar seis lotes de fruta de los que llegan a la planta en una temporada, a nadie le interesan esos seis lotes en particular; interesa saber cuánto varían los lotes en general. Un factor así es **aleatorio**.
+Hasta ahora los niveles de cada factor se eligieron deliberadamente y las conclusiones se refieren solo a ellos: los cuatro métodos de secado, los cuatro tipos de empaque. Un factor así es **fijo**. En otros problemas los niveles que se observan son una muestra aleatoria de una población grande de niveles posibles, y el interés está en esa población. Si se eligen al azar seis lotes de fruta de los que llegan a la planta en una temporada, a nadie le interesan esos seis lotes en particular; interesa saber cuánto varían los lotes en general. Un factor así es **aleatorio**.
 
 La distinción depende del objetivo del estudio y del modo en que se eligieron los niveles, no del factor en sí. Los operadores de una planta pueden ser un factor fijo si se quiere saber cuál de los tres operadores actuales necesita capacitación, y aleatorio si se quiere saber cuánta variabilidad introducen los operadores en general.
 
-## 4.7.2 Modelo de un factor aleatorio
+## 2.6.2 Modelo de un factor aleatorio
 
-**Definición 4.5 (Modelo de efectos aleatorios).** Se eligen al azar \\(a\\) niveles de un factor y se toman \\(n\\) observaciones en cada uno. El modelo es
+**Definición 2.12 (Modelo de efectos aleatorios).** Se eligen al azar \\(a\\) niveles de un factor y se toman \\(n\\) observaciones en cada uno. (Escribimos \\(a\\) en lugar de \\(k\\) para recordar que los niveles observados son una muestra de una población de niveles.) El modelo es
 
 \\[
 Y\_{ij} = \mu + \tau\_i + \varepsilon\_{ij}, \qquad i = 1, \dots, a, \quad j = 1, \dots, n,
@@ -24,7 +24,7 @@ La hipótesis de interés se refiere a la población de niveles:
 H\_0: \sigma\_\tau^2 = 0 \qquad \text{contra} \qquad H\_1: \sigma\_\tau^2 > 0.
 \\]
 
-**Teorema 4.3.** En el modelo de efectos aleatorios con diseño balanceado,
+**Teorema 2.11.** En el modelo de efectos aleatorios con diseño balanceado,
 
 \\[
 \mathbb{E}[CM\_{Trat}] = \sigma^2 + n\sigma\_\tau^2, \qquad \mathbb{E}[CM\_E] = \sigma^2,
@@ -46,7 +46,7 @@ de donde \\(\mathbb{E}[CM\_{Trat}] = \sigma^2 + n\sigma\_\tau^2\\). Dentro de ca
 
 Bajo \\(H\_0\\), el estadístico \\(F\_0 = CM\_{Trat}/CM\_E\\) tiene distribución \\(F\_{a-1,\\,a(n-1)}\\): **la prueba es la misma que en el modelo fijo**, aunque la hipótesis y la interpretación cambian.
 
-## 4.7.3 Estimación de los componentes de varianza
+## 2.6.3 Estimación de los componentes de varianza
 
 Igualando los cuadrados medios con sus esperanzas se obtienen los **estimadores por el método de análisis de varianza**:
 
@@ -56,7 +56,7 @@ Igualando los cuadrados medios con sus esperanzas se obtienen los **estimadores 
 
 Ambos son insesgados. El segundo puede resultar negativo cuando \\(CM\_{Trat} < CM\_E\\); en ese caso se reporta \\(\hat{\sigma}\_\tau^2 = 0\\), o se usa el método de **máxima verosimilitud restringida** (REML), que respeta la restricción \\(\sigma\_\tau^2 \ge 0\\) y coincide con el método de ANOVA en diseños balanceados cuando la estimación es positiva.
 
-**Definición 4.6 (Correlación intraclase).** La proporción de la varianza total debida al factor aleatorio,
+**Definición 2.13 (Correlación intraclase).** La proporción de la varianza total debida al factor aleatorio,
 
 \\[
 \rho = \frac{\sigma\_\tau^2}{\sigma\_\tau^2 + \sigma^2},
@@ -64,7 +64,7 @@ Ambos son insesgados. El segundo puede resultar negativo cuando \\(CM\_{Trat} < 
 
 es la **correlación intraclase**: la correlación entre dos observaciones del mismo nivel.
 
-**Proposición 4.3.** Un intervalo de confianza de nivel \\(1 - \alpha\\) para \\(\rho\\) es
+**Proposición 2.12.** Un intervalo de confianza de nivel \\(1 - \alpha\\) para \\(\rho\\) es
 
 \\[
 \left[\frac{L}{1 + L},\ \frac{U}{1 + U}\right], \qquad
@@ -74,7 +74,7 @@ U = \frac{1}{n}\left(\frac{F\_0}{F\_{1-\alpha/2,\\,a-1,\\,a(n-1)}} - 1\right),
 
 donde \\(F\_{\alpha/2,\\,\nu\_1,\\,\nu\_2}\\) denota el cuantil superior \\(\alpha/2\\). Si \\(L\\) o \\(U\\) resultan negativos, lo que ocurre cuando \\(F\_0\\) es pequeño, se reemplazan por cero, porque \\(\sigma\_\tau^2/\sigma^2\\) no puede ser negativo; el intervalo para \\(\rho\\) queda así dentro de \\([0, 1)\\).
 
-*Demostración.* Por el Teorema 4.3, con \\(\theta = \sigma\_\tau^2/\sigma^2\\), la variable \\(F\_0/(1 + n\theta)\\) tiene distribución \\(F\_{a-1,\\,a(n-1)}\\). Entonces
+*Demostración.* Por el Teorema 2.11, con \\(\theta = \sigma\_\tau^2/\sigma^2\\), la variable \\(F\_0/(1 + n\theta)\\) tiene distribución \\(F\_{a-1,\\,a(n-1)}\\). Entonces
 
 \\[
 \mathbb{P}\left(F\_{1-\alpha/2} \le \frac{F\_0}{1 + n\theta} \le F\_{\alpha/2}\right) = 1 - \alpha,
@@ -82,9 +82,9 @@ donde \\(F\_{\alpha/2,\\,\nu\_1,\\,\nu\_2}\\) denota el cuantil superior \\(\alp
 
 y al despejar \\(\theta\\) se obtiene \\(L \le \theta \le U\\). Como \\(\rho = \theta/(1 + \theta)\\) es creciente en \\(\theta\\), el intervalo se traslada a \\(\rho\\). \\(\blacksquare\\)
 
-## 4.7.4 Ejemplo
+## 2.6.4 Ejemplo
 
-**Ejemplo 4.7 (Variación entre lotes).** La planta recibe mango de muchos productores. Para saber qué parte de la variación en el contenido de azúcar se debe a los lotes, se eligen al azar seis lotes de la temporada y de cada uno se miden los grados Brix de cuatro frutos (`datos/u4_brix_lotes.csv`):
+**Ejemplo 2.5 (Variación entre lotes).** La planta recibe mango de muchos productores. Para saber qué parte de la variación en el contenido de azúcar se debe a los lotes, se eligen al azar seis lotes de la temporada y de cada uno se miden los grados Brix de cuatro frutos (`datos/u2_brix_lotes.csv`):
 
 | Lote | Brix | Media |
 |---|---|---|
@@ -113,23 +113,6 @@ Cerca del 80 % de la variación del contenido de azúcar se debe a diferencias e
 
 La gran media \\(\hat{\mu} = 15.61\\) tiene error estándar \\(\sqrt{CM\_{Trat}/(an)} = \sqrt{2.8247/24} = 0.343\\), y no \\(\sqrt{CM\_E/(an)}\\), porque los seis lotes son una muestra de la población de lotes.
 
-## 4.7.5 Dos factores: modelos aleatorio y mixto
+El modelo de efectos aleatorios es el punto de partida de los modelos mixtos, que combinan factores fijos y aleatorios. En la Sección 4.6 se extiende a dos factores, donde la distinción entre fijo y aleatorio cambia el denominador de las pruebas \\(F\\). Los cálculos de esta sección se reproducen con Python en el laboratorio (Sección 2.7.7).
 
-Cuando hay dos factores, cada uno puede ser fijo o aleatorio. Lo que cambia son los cuadrados medios esperados y, con ellos, el denominador correcto de cada prueba \\(F\\). Para el factorial de dos factores con \\(n\\) réplicas:
-
-| Fuente | Ambos fijos | Ambos aleatorios | \\(A\\) fijo, \\(B\\) aleatorio |
-|---|---|---|---|
-| \\(A\\) | \\(\sigma^2 + bn\frac{\sum\tau\_i^2}{a-1}\\) | \\(\sigma^2 + n\sigma\_{\tau\beta}^2 + bn\sigma\_\tau^2\\) | \\(\sigma^2 + n\sigma\_{\tau\beta}^2 + bn\frac{\sum\tau\_i^2}{a-1}\\) |
-| \\(B\\) | \\(\sigma^2 + an\frac{\sum\beta\_j^2}{b-1}\\) | \\(\sigma^2 + n\sigma\_{\tau\beta}^2 + an\sigma\_\beta^2\\) | \\(\sigma^2 + an\sigma\_\beta^2\\) |
-| \\(AB\\) | \\(\sigma^2 + n\frac{\sum\sum(\tau\beta)\_{ij}^2}{(a-1)(b-1)}\\) | \\(\sigma^2 + n\sigma\_{\tau\beta}^2\\) | \\(\sigma^2 + n\sigma\_{\tau\beta}^2\\) |
-| Error | \\(\sigma^2\\) | \\(\sigma^2\\) | \\(\sigma^2\\) |
-
-La columna del modelo mixto corresponde al llamado *modelo restringido*, que impone \\(\sum\_i (\tau\beta)\_{ij} = 0\\) para cada \\(j\\).
-
-La regla para construir cada prueba es buscar como denominador el cuadrado medio cuya esperanza coincide con la del numerador cuando la hipótesis nula es cierta. En el modelo aleatorio, los efectos principales se prueban contra \\(CM\_{AB}\\), no contra \\(CM\_E\\). En el modelo mixto, el factor fijo se prueba contra \\(CM\_{AB}\\) y el aleatorio contra \\(CM\_E\\). Usar \\(CM\_E\\) por costumbre en todos los casos infla la tasa de error tipo I cuando la interacción es grande.
-
-La intuición del modelo mixto es la siguiente: si los operadores son aleatorios y la diferencia entre dos métodos cambia de un operador a otro, la conclusión sobre los métodos debe valer para la población de operadores, y la variación de la diferencia entre operadores (la interacción) es la vara con la que hay que medirla.
-
-Los programas modernos ajustan estos modelos por REML. En la Sección 4.8 se usa `mixedlm` de `statsmodels`, que en el caso balanceado reproduce los estimadores del método de ANOVA.
-
-> **Actividad 4.7.** Una empresa quiere saber si tres instrumentos de medición dan resultados comparables cuando los usan sus técnicos. Elige al azar cinco técnicos de los veinte que tiene, y cada técnico mide dos veces la misma pieza con cada instrumento. Indique qué factores son fijos y cuáles aleatorios, escriba la tabla de grados de libertad y diga contra qué cuadrado medio se prueba cada efecto.
+> **Actividad 2.6.** (a) Clasifique como fijo o aleatorio el factor de cada situación y justifique su respuesta: cuatro variedades de mango que la planta procesa; cinco días elegidos al azar durante la temporada; tres analistas de un laboratorio que emplea a veinticinco. (b) En el Ejemplo 2.5, calcule el error estándar de \\(\hat{\mu}\\) que se obtendría si los lotes se trataran como un factor fijo y explique por qué ese valor subestima la incertidumbre sobre la media de la población de lotes.

@@ -56,7 +56,8 @@ Fijar la semilla del generador permite que otra persona reproduzca exactamente l
 | Factorial de tres factores | `y ~ C(A) * C(B) * C(C)` | 4.4 |
 | Solo interacciones dobles | `y ~ (C(A) + C(B) + C(C)) ** 2` | 4.4 |
 | Factorial \\(2^k\\) codificado | `y ~ A * B * C` (columnas \\(\pm 1\\)) | 5.1 |
-| Efectos aleatorios | `smf.mixedlm("y ~ 1", df, groups=df["grupo"])` | 4.7 |
+| Superficie de segundo orden | `y ~ x1 + x2 + I(x1**2) + I(x2**2) + x1:x2` | 5.3 |
+| Efectos aleatorios | `smf.mixedlm("y ~ 1", df, groups=df["grupo"])` | 2.6 |
 
 El operador `*` incluye los efectos principales y todas sus interacciones; `:` denota solo la interacción, y `** 2` limita el modelo a interacciones de segundo orden.
 
@@ -116,7 +117,7 @@ for n in range(2, 15):
     print(n, round(potencia(4, n, 0.35, 0.5), 3))
 ```
 
-El parámetro de no centralidad es \\(\lambda = n\sum\tau\_i^2/\sigma^2\\) (Teorema 2.5). Para la diferencia mínima \\(D\\) entre dos medias se usa \\(\sum\tau\_i^2 = D^2/2\\) (Proposición 2.6).
+El parámetro de no centralidad es \\(\lambda = n\sum\tau\_i^2/\sigma^2\\) (Teorema 2.6). Para la diferencia mínima \\(D\\) entre dos medias se usa \\(\sum\tau\_i^2 = D^2/2\\) (Proposición 2.7).
 
 ## B.8 Diseños de dos niveles
 
@@ -133,7 +134,7 @@ D["D"] = D["A"] * D["B"] * D["C"]
 efecto = (x * y).sum() / (len(y) / 2)
 ```
 
-Las funciones `efectos`, `lenth`, `fraccion` y `relacion_definidora` del laboratorio 5.3 cubren el análisis de factoriales sin réplicas y la estructura de alias.
+Las funciones `efectos`, `lenth`, `fraccion` y `relacion_definidora` del laboratorio 5.4 cubren el análisis de factoriales sin réplicas y la estructura de alias.
 
 ## B.9 Errores frecuentes
 

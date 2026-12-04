@@ -56,7 +56,7 @@ La **gráfica de interacción** coloca los niveles de un factor en el eje horizo
 
 Con los datos del Ejemplo 4.1, la línea de 3 mm baja de 78.5 a 58.9 y la de 5 mm baja de 75.1 a 66.8. A 55 °C la rebanada delgada retiene más vitamina; a 75 °C ocurre lo contrario. Las líneas se cruzan, y por eso ninguna afirmación del tipo «el grosor de 3 mm es mejor» es válida sin decir a qué temperatura.
 
-En el laboratorio (Sección 4.8) se construyen estas gráficas con `statsmodels`.
+En el laboratorio (Sección 4.7) se construyen estas gráficas con `statsmodels`.
 
 ## 4.1.5 Ventajas del diseño factorial
 

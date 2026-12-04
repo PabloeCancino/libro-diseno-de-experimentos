@@ -140,7 +140,7 @@ El cociente \\(CM\_B/CM\_E = 15.06\\) indica que los lotes realmente difieren. B
 ## 3.1.6 Observaciones
 
 - **Supuestos.** Además de normalidad, varianza constante e independencia, el DBCA supone aditividad. Una gráfica de residuos contra valores ajustados con forma curva, o una gráfica de perfiles por bloque con líneas que se cruzan mucho, sugieren interacción tratamiento × bloque.
-- **Bloques como factor aleatorio.** Si los lotes son una muestra de una población de lotes posibles, se pueden modelar como efectos aleatorios; para probar los tratamientos el análisis es el mismo.
+- **Bloques como factor aleatorio.** Si los lotes son una muestra de una población de lotes posibles, se pueden modelar como efectos aleatorios (Sección 2.6); para probar los tratamientos el análisis es el mismo.
 - **Dato faltante.** Si se pierde una observación, el diseño deja de ser balanceado. Hoy basta ajustar el modelo lineal con los datos disponibles, como se muestra en el laboratorio; los textos clásicos estiman el dato faltante con una fórmula que minimiza \\(SC\_E\\).
 
 > **Actividad 3.1.** Construya la gráfica de perfiles del Ejemplo 3.1: en el eje horizontal los lotes, en el vertical la humedad, una línea por método. ¿Las líneas son aproximadamente paralelas? ¿Qué indicaría lo contrario?

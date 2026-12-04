@@ -24,61 +24,37 @@
 9. Demuestre que en un factorial \\(2^k\\) con \\(n\\) réplicas, \\(SC = \text{Contraste}^2/(n2^k)\\) y \\(\text{Efecto} = \text{Contraste}/(n2^{k-1})\\). Verifique que para \\(k = 3\\) se obtienen las fórmulas de la Sección 4.4.2.
 10. En el Ejemplo 4.4, calcule el efecto de la temperatura por separado para cada pretratamiento y compruebe que su semidiferencia es el efecto \\(TP\\).
 
-## Bloque C: Transformaciones y efectos aleatorios
+## Bloque C: Modelos aleatorios y mixtos
 
-11. Use el método delta para mostrar que si \\(Y\\) es binomial con proporción \\(p\\) y \\(m\\) ensayos, la transformación \\(h(y) = \arcsin\sqrt{y/m}\\) tiene varianza aproximada \\(1/(4m)\\), que no depende de \\(p\\).
-12. Muestre que la transformación de Box–Cox \\(y^{(\lambda)}\\) tiende a \\(\dot{y}\ln y\\) cuando \\(\lambda \to 0\\).
-13. Para cada situación, proponga una transformación y justifíquela: (a) número de frutos dañados por caja; (b) tiempo hasta la aparición de mohos, cuya desviación estándar es proporcional a la media; (c) porcentaje de semillas germinadas de 50 sembradas.
-14. Cinco operadores elegidos al azar miden tres veces el diámetro (mm) de la misma pieza:
-
-    | Operador | Mediciones |
-    |---|---|
-    | 1 | 50.2, 50.6, 50.1 |
-    | 2 | 49.6, 49.9, 49.4 |
-    | 3 | 50.8, 51.0, 50.5 |
-    | 4 | 50.1, 49.8, 50.3 |
-    | 5 | 49.9, 50.4, 50.0 |
-
-    (a) Pruebe \\(H\_0: \sigma\_\tau^2 = 0\\). (b) Estime los componentes de varianza. (c) ¿Qué proporción de la variabilidad de la medición se debe a los operadores? En el lenguaje de la metrología, ¿el problema principal es de repetibilidad o de reproducibilidad?
-15. Demuestre que en el modelo de efectos aleatorios \\(\operatorname{Corr}(Y\_{ij}, Y\_{ij'}) = \rho\\) para \\(j \neq j'\\), y que \\(\operatorname{Var}(\bar{Y}\_{\cdot\cdot}) = (\sigma^2 + n\sigma\_\tau^2)/(an)\\).
-16. En un factorial de dos factores aleatorios, demuestre que el estadístico \\(CM\_A/CM\_E\\) no tiene distribución \\(F\\) bajo \\(H\_0: \sigma\_\tau^2 = 0\\) cuando \\(\sigma\_{\tau\beta}^2 > 0\\). ¿Qué estadístico sí la tiene?
+11. En un factorial de dos factores aleatorios, demuestre que el estadístico \\(CM\_A/CM\_E\\) no tiene distribución \\(F\\) bajo \\(H\_0: \sigma\_\tau^2 = 0\\) cuando \\(\sigma\_{\tau\beta}^2 > 0\\). ¿Qué estadístico sí la tiene?
+12. Un estudio de repetibilidad y reproducibilidad usa diez piezas y tres operadores, ambos elegidos al azar, y cada operador mide dos veces cada pieza en orden aleatorio. (a) Escriba la tabla de grados de libertad y de cuadrados medios esperados. (b) Indique contra qué cuadrado medio se prueba cada efecto. (c) Escriba los estimadores de los componentes de varianza y exprese con ellos la varianza de repetibilidad y la de reproducibilidad.
 
 ## Bloque D: Reactivos de opción múltiple
 
-17. Un factorial \\(3 \times 4\\) con 2 réplicas tiene, para la interacción y el error, respectivamente:
+13. Un factorial \\(3 \times 4\\) con 2 réplicas tiene, para la interacción y el error, respectivamente:
     - A) 6 y 12 grados de libertad
     - B) 6 y 24 grados de libertad
     - C) 12 y 12 grados de libertad
     - D) 5 y 18 grados de libertad
-18. En un factorial de dos factores, la interacción es significativa y el efecto principal de \\(B\\) no lo es. La conclusión correcta es:
+14. En un factorial de dos factores, la interacción es significativa y el efecto principal de \\(B\\) no lo es. La conclusión correcta es:
     - A) \\(B\\) no influye en la respuesta y puede fijarse en cualquier nivel.
     - B) El efecto de \\(B\\) depende del nivel de \\(A\\), y se analiza con las medias de celda.
     - C) Debe eliminarse la interacción del modelo para probar \\(B\\) correctamente.
     - D) El experimento es inválido porque los resultados son contradictorios.
-19. Si en un \\(2^2\\) las medias son \\(\bar{y}\_{--} = 10\\), \\(\bar{y}\_{+-} = 14\\), \\(\bar{y}\_{-+} = 12\\) y \\(\bar{y}\_{++} = 20\\), el efecto de la interacción \\(AB\\) es:
+15. Si en un \\(2^2\\) las medias son \\(\bar{y}\_{--} = 10\\), \\(\bar{y}\_{+-} = 14\\), \\(\bar{y}\_{-+} = 12\\) y \\(\bar{y}\_{++} = 20\\), el efecto de la interacción \\(AB\\) es:
     - A) 2
     - B) 4
     - C) 6
     - D) 8
-20. Para conteos de colonias cuya varianza es proporcional a la media, la transformación recomendada es:
-    - A) \\(\ln y\\)
-    - B) \\(1/y\\)
-    - C) \\(\sqrt{y}\\)
-    - D) \\(y^2\\)
-21. En un modelo de un factor aleatorio con \\(CM\_{Trat} = 12\\), \\(CM\_E = 4\\) y \\(n = 4\\), la estimación de \\(\sigma\_\tau^2\\) es:
-    - A) 2
-    - B) 3
-    - C) 8
-    - D) 0.67
-22. En un factorial de dos factores con \\(A\\) fijo y \\(B\\) aleatorio (modelo restringido), el efecto de \\(A\\) se prueba contra:
+16. En un factorial de dos factores con \\(A\\) fijo y \\(B\\) aleatorio (modelo restringido), el efecto de \\(A\\) se prueba contra:
     - A) \\(CM\_E\\)
     - B) \\(CM\_B\\)
     - C) \\(CM\_{AB}\\)
     - D) \\(CM\_B + CM\_{AB} - CM\_E\\)
 
-*Respuestas del Bloque D:* 17 A, 18 B, 19 A, 20 C, 21 A, 22 C.
+*Respuestas del Bloque D:* 13 A, 14 B, 15 A, 16 C.
 
-*Resultados para verificar.* Ejercicio 6: \\(SC\_{Adh} = 11.84\\), \\(SC\_{Sup} = 18.25\\), \\(SC\_{AB} = 5.79\\), \\(CM\_E = 0.297\\) con 6 gl; la interacción es significativa (\\(p = 0.013\\)). Ejercicio 14: \\(F\_0 = 7.69\\) (\\(p = 0.004\\)), \\(\hat{\sigma}^2 = 0.066\\), \\(\hat{\sigma}\_\tau^2 = 0.147\\).
+*Resultados para verificar.* Ejercicio 6: \\(SC\_{Adh} = 11.84\\), \\(SC\_{Sup} = 18.25\\), \\(SC\_{AB} = 5.79\\), \\(CM\_E = 0.297\\) con 6 gl; la interacción es significativa (\\(p = 0.013\\)).
 
 ## Proyecto de la unidad
 

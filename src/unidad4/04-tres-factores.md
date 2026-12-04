@@ -24,7 +24,7 @@ La descomposición de la variabilidad extiende el Teorema 4.1, con la misma téc
 | Error | \\(abc(n-1)\\) | \\(\sigma^2\\) | |
 | Total | \\(abcn - 1\\) | | |
 
-Las sumas de cuadrados se calculan con totales. Por ejemplo, \\(SC\_{AB} = SC\_{\text{Subtot}(AB)} - SC\_A - SC\_B\\), donde \\(SC\_{\text{Subtot}(AB)} = \frac{1}{cn}\sum\_i\sum\_j Y\_{ij\cdot\cdot}^2 - Y\_{\cdot\cdot\cdot\cdot}^2/N\\), y la interacción triple se obtiene restando de la suma de cuadrados de las \\(abc\\) celdas todos los efectos de orden menor. En la práctica el cálculo se hace con software (Sección 4.8); lo importante es entender qué compara cada fila.
+Las sumas de cuadrados se calculan con totales. Por ejemplo, \\(SC\_{AB} = SC\_{\text{Subtot}(AB)} - SC\_A - SC\_B\\), donde \\(SC\_{\text{Subtot}(AB)} = \frac{1}{cn}\sum\_i\sum\_j Y\_{ij\cdot\cdot}^2 - Y\_{\cdot\cdot\cdot\cdot}^2/N\\), y la interacción triple se obtiene restando de la suma de cuadrados de las \\(abc\\) celdas todos los efectos de orden menor. En la práctica el cálculo se hace con software (Sección 4.7); lo importante es entender qué compara cada fila.
 
 ## 4.4.2 El caso de dos niveles: contrastes
 

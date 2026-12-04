@@ -28,7 +28,7 @@ donde \\(\mu\\) es la media global, \\(\tau\_i\\) es el efecto del tratamiento \
 
 En un diseño balanceado la restricción equivale a \\(\sum\_i \tau\_i = 0\\) y \\(\mu\\) es el promedio simple de las \\(\mu\_i\\), como en la Sección 1.2.4. Con \\(n\_i\\) distintos, \\(\mu = \sum\_i n\_i\mu\_i/N\\) es el promedio ponderado por el número de réplicas; esta convención simplifica los cálculos y no altera la hipótesis \\(H\_0\\), que en ambos casos afirma que todas las \\(\mu\_i\\) son iguales.
 
-El modelo es de **efectos fijos** porque los \\(k\\) tratamientos fueron elegidos deliberadamente y las conclusiones se refieren solo a ellos. Si los tratamientos fueran una muestra aleatoria de una población grande de tratamientos posibles, el modelo sería de **efectos aleatorios** (Sección 4.7).
+El modelo es de **efectos fijos** porque los \\(k\\) tratamientos fueron elegidos deliberadamente y las conclusiones se refieren solo a ellos. Si los tratamientos fueran una muestra aleatoria de una población grande de tratamientos posibles, el modelo sería de **efectos aleatorios** (Sección 2.6).
 
 Bajo el modelo, \\(Y\_{ij} \sim \mathcal{N}(\mu\_i, \sigma^2)\\) con \\(\mu\_i = \mu + \tau\_i\\). La hipótesis de que los tratamientos no difieren se escribe de dos formas equivalentes:
 
@@ -107,7 +107,7 @@ El teorema explica la lógica del análisis. \\(CM\_E\\) estima \\(\sigma^2\\) s
 F\_0 = \frac{CM\_{Trat}}{CM\_E} \sim F\_{k-1,\\, N-k}.
 \\]
 
-El resultado es consecuencia del teorema de Cochran sobre formas cuadráticas de variables normales; una demostración completa puede consultarse en los textos de modelos lineales citados en el Apéndice D. La distribución de \\(SC\_E/\sigma^2\\) no depende de \\(H\_0\\): es \\(\chi^2\_{N-k}\\) por ser suma de las \\(k\\) variables independientes \\((n\_i - 1)S\_i^2/\sigma^2 \sim \chi^2\_{n\_i - 1}\\).
+El resultado es consecuencia del teorema de Cochran sobre formas cuadráticas de variables normales, que se demuestra en la Sección 2.5 (Teorema 2.10 y Corolario 2.2). La distribución de \\(SC\_E/\sigma^2\\) no depende de \\(H\_0\\): es \\(\chi^2\_{N-k}\\) por ser suma de las \\(k\\) variables independientes \\((n\_i - 1)S\_i^2/\sigma^2 \sim \chi^2\_{n\_i - 1}\\).
 
 **Regla de decisión.** Se rechaza \\(H\_0\\) al nivel \\(\alpha\\) si \\(F\_0 > F\_{\alpha,\\, k-1,\\, N-k}\\), o equivalentemente si el valor \\(p = \mathbb{P}(F\_{k-1, N-k} > F\_0)\\) es menor que \\(\alpha\\).
 
