@@ -1,6 +1,6 @@
 # 3.4 Laboratorio: diseños de bloques con Python
 
-Este laboratorio reproduce los Ejemplos 3.1 a 3.3. El código sigue la estructura del laboratorio 2.5; solo cambia la fórmula del modelo.
+Este laboratorio reproduce los Ejemplos 3.1 a 3.3. El código sigue la estructura del laboratorio 2.7; solo cambia la fórmula del modelo.
 
 ## 3.4.1 Bloques completos al azar
 
@@ -110,7 +110,7 @@ Este procedimiento parte siempre del cuadrado cíclico, así que solo alcanza lo
 
 ## 3.4.5 Práctica de laboratorio
 
-1. Repitan el experimento de la práctica 2.5 identificando una fuente de variación que puedan bloquear (día, persona que mide, lote de material).
+1. Repitan el experimento de la práctica 2.7 identificando una fuente de variación que puedan bloquear (día, persona que mide, lote de material).
 2. Diseñen un DBCA con al menos cuatro bloques y aleatoricen dentro de cada bloque.
 3. Analicen los datos como DBCA y como DCA, calculen la eficiencia relativa y discutan si el bloqueo valió la pena.
 4. Revisen la aditividad con la gráfica de perfiles y los supuestos con las gráficas de residuos.

@@ -190,7 +190,7 @@ La clave de cada reactivo indica la unidad y el número: DE-U2-03 es el tercer r
 - *B)* Olvida que \\(\lambda\\) también depende de \\(n\\) y de \\(\sigma^2\\).
 - *D)* Supone, sin fundamento, una dependencia cuadrática.
 
-*Sección 2.4 (Teorema 2.5).*
+*Sección 2.4 (Teorema 2.6).*
 
 ---
 
@@ -358,7 +358,7 @@ La clave de cada reactivo indica la unidad y el número: DE-U2-03 es el tercer r
 - *B)* Es la proporción debida al error, \\(\sigma^2/(\sigma\_\tau^2 + \sigma^2)\\).
 - *C)* Es \\(\sigma^2/\sigma\_\tau^2\\).
 
-*Sección 4.7 (Definición 4.6).*
+*Sección 2.6 (Definición 2.13).*
 
 ---
 
@@ -398,7 +398,7 @@ La clave de cada reactivo indica la unidad y el número: DE-U2-03 es el tercer r
 - *B)* \\(CM\_B\\) incluye \\(\sigma\_\beta^2\\), que no aparece en \\(\mathbb{E}[CM\_A]\\).
 - *D)* No es un cuadrado medio con la esperanza requerida.
 
-*Sección 4.7.5.*
+*Sección 4.6.*
 
 ---
 

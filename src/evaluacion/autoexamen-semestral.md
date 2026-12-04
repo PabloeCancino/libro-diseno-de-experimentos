@@ -258,7 +258,7 @@ No abras estos bloques hasta haber terminado el examen completo.
 | 13 | C | \\(2 \times 3 \times 4 \times 2 = 48\\). A suma los niveles y B olvida las réplicas. |
 | 14 | A | \\((2-1)(3-1)(4-1) = 6\\). |
 | 15 | B | Con interacción, las medias marginales promedian efectos que cambian con \\(B\\). |
-| 16 | B | \\(\sigma \propto \mu\\) corresponde a \\(\alpha = 1\\) en el Corolario 4.2. A corresponde a conteos (\\(\alpha = 1/2\\)). |
+| 16 | B | \\(\sigma \propto \mu\\) corresponde a \\(\alpha = 1\\) en el Corolario 2.1. A corresponde a conteos (\\(\alpha = 1/2\\)). |
 | 17 | B | Lo que define un factor aleatorio es cómo se eligieron sus niveles y a qué población se refiere la inferencia. A describe la aleatorización, que se aplica a todo experimento. |
 | 18 | C | \\(2^5 - 1 = 31\\). |
 | 19 | C | La única palabra tiene cinco letras. |
@@ -273,7 +273,7 @@ No abras estos bloques hasta haber terminado el examen completo.
 
 *Rúbrica:* tabla de ANOVA correcta (3 puntos), decisión (1), HSD y comparaciones (2).
 
-**Reactivo 22.** (a) Por la Proposición 2.6, \\(\sum\tau\_i^2 \ge D^2/2 = 4.5\\), y \\(\lambda = n(4.5)/4 = 1.125\\,n\\). (b) La potencia supera 0.80 por primera vez con \\(n = 10\\) (0.817), de modo que se necesitan 10 réplicas por tratamiento y 30 corridas.
+**Reactivo 22.** (a) Por la Proposición 2.7, \\(\sum\tau\_i^2 \ge D^2/2 = 4.5\\), y \\(\lambda = n(4.5)/4 = 1.125\\,n\\). (b) La potencia supera 0.80 por primera vez con \\(n = 10\\) (0.817), de modo que se necesitan 10 réplicas por tratamiento y 30 corridas.
 
 *Rúbrica:* valor mínimo de \\(\sum\tau\_i^2\\) con justificación (2 puntos), expresión de \\(\lambda\\) (2), elección de \\(n\\) (2).
 
@@ -311,7 +311,7 @@ Como \\(52.0 > 5.14\\), los tratamientos difieren. (b) Como DCA, \\(SC\_E = 18 +
 
 **Reactivo 28.** Es el Teorema 2.2. Para el error, dentro de cada tratamiento \\(\mathbb{E}\left[\sum\_j (Y\_{ij} - \bar{Y}\_{i\cdot})^2\right] = (n - 1)\sigma^2\\), y al sumar sobre \\(i\\) y dividir entre \\(k(n - 1)\\) se obtiene \\(\sigma^2\\). Para los tratamientos, \\(\bar{Y}\_{i\cdot} - \bar{Y}\_{\cdot\cdot} = \tau\_i + (\bar{\varepsilon}\_{i\cdot} - \bar{\varepsilon}\_{\cdot\cdot})\\); la esperanza del cuadrado es \\(\tau\_i^2 + \sigma^2(k - 1)/(kn)\\), el producto cruzado tiene esperanza cero y al multiplicar por \\(n\\), sumar sobre \\(i\\) y dividir entre \\(k - 1\\) resulta \\(\sigma^2 + n\sum\tau\_i^2/(k - 1)\\).
 
-**Reactivo 29.** Es el Teorema 4.3. Las medias \\(\bar{Y}\_{i\cdot}\\) son independientes con varianza \\(\sigma\_\tau^2 + \sigma^2/n\\), de modo que \\(\mathbb{E}\left[\sum\_i(\bar{Y}\_{i\cdot} - \bar{Y}\_{\cdot\cdot})^2\right] = (a - 1)(\sigma\_\tau^2 + \sigma^2/n)\\). Al multiplicar por \\(n\\) y dividir entre \\(a - 1\\) se obtiene \\(\sigma^2 + n\sigma\_\tau^2\\). Como \\(\mathbb{E}[CM\_E] = \sigma^2\\), el estimador \\((CM\_{Trat} - CM\_E)/n\\) es insesgado para \\(\sigma\_\tau^2\\).
+**Reactivo 29.** Es el Teorema 2.11. Las medias \\(\bar{Y}\_{i\cdot}\\) son independientes con varianza \\(\sigma\_\tau^2 + \sigma^2/n\\), de modo que \\(\mathbb{E}\left[\sum\_i(\bar{Y}\_{i\cdot} - \bar{Y}\_{\cdot\cdot})^2\right] = (a - 1)(\sigma\_\tau^2 + \sigma^2/n)\\). Al multiplicar por \\(n\\) y dividir entre \\(a - 1\\) se obtiene \\(\sigma^2 + n\sigma\_\tau^2\\). Como \\(\mathbb{E}[CM\_E] = \sigma^2\\), el estimador \\((CM\_{Trat} - CM\_E)/n\\) es insesgado para \\(\sigma\_\tau^2\\).
 
 **Reactivo 30.** Es el Teorema 5.1 y la Proposición 5.2. El efecto es la diferencia de dos medias independientes de \\(n2^{k-1}\\) observaciones cada una, con varianza \\(2\sigma^2/(n2^{k-1}) = \sigma^2/(n2^{k-2})\\). En la fracción, la columna de \\(W\\) es la columna de unos, y la de \\(XW\\) es la de \\(X\\) multiplicada por ella; las dos columnas coinciden, así que el contraste tiene esperanza igual a la suma de los dos efectos.
 
@@ -359,7 +359,7 @@ Más allá del total, cualquier unidad por debajo del 60 % merece atención prio
 | 3 | [1.2 Definiciones básicas](../unidad1/02-definiciones-basicas.md) |
 | 4 | [1.3 Etapas del diseño de un experimento](../unidad1/03-etapas-diseno.md) |
 | 1, 2 | [1.5 Principios básicos](../unidad1/05-principios-basicos.md) |
-| 5, 6, 21, 27, 28 | [2.1 DCA y análisis de varianza](../unidad2/01-dca-anova.md) |
+| 5, 6, 21, 27, 28 | [2.1 DCA y análisis de varianza](../unidad2/01-dca-anova.md) y [2.5 El ANOVA como modelo lineal](../unidad2/05-modelo-lineal.md) |
 | 7, 21 (b) | [2.2 Comparaciones múltiples](../unidad2/02-comparaciones-multiples.md) |
 | 8 | [2.3 Verificación de supuestos](../unidad2/03-verificacion-supuestos.md) |
 | 22 | [2.4 Tamaño de muestra y potencia](../unidad2/04-tamano-muestra.md) |
@@ -368,8 +368,8 @@ Más allá del total, cualquier unidad por debajo del 60 % merece atención prio
 | 12 | [3.3 Cuadro grecolatino](../unidad3/03-cuadro-grecolatino.md) |
 | 13, 14, 24 | [4.3 Dos factores](../unidad4/03-dos-factores.md) y [4.4 Tres factores](../unidad4/04-tres-factores.md) |
 | 15 | [4.3.5 Efectos simples](../unidad4/03-dos-factores.md) |
-| 16 | [4.5 Transformaciones](../unidad4/05-transformaciones.md) |
-| 17, 25, 29 | [4.7 Efectos aleatorios](../unidad4/07-efectos-aleatorios.md) |
+| 16 | [2.3.6 Transformaciones](../unidad2/03-verificacion-supuestos.md) |
+| 17, 25, 29 | [2.6 Efectos aleatorios](../unidad2/06-efectos-aleatorios.md) |
 | 18, 30 | [5.1 Factoriales 2ᵏ](../unidad5/01-factorial-2k.md) |
 | 19, 20, 26, 30 | [5.2 Fraccionados](../unidad5/02-factorial-fraccionado.md) |
 

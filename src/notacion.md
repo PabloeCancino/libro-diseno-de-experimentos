@@ -17,6 +17,16 @@ A lo largo del texto se emplea la siguiente notación, salvo advertencia explíc
 | \\(\varepsilon\_{ij}\\) | Error aleatorio, con \\(\varepsilon\_{ij} \sim \mathcal{N}(0, \sigma^2)\\) independientes. |
 | \\(\sigma^2\_\tau\\) | Componente de varianza de un factor aleatorio. |
 
+## Modelo lineal
+
+| Símbolo | Significado |
+|---|---|
+| \\(\mathbf{Y}\\), \\(\mathbf{X}\\), \\(\boldsymbol{\beta}\\) | Vector de observaciones, matriz de diseño y vector de parámetros en \\(\mathbf{Y} = \mathbf{X}\boldsymbol{\beta} + \boldsymbol{\varepsilon}\\) (Sección 2.5). |
+| \\(\mathbf{1}\_m\\), \\(\mathbf{J}\_m\\) | Vector de \\(m\\) unos y matriz de \\(m \times m\\) de unos. |
+| \\(\mathbf{P}\\), \\(\mathbf{P}\_1\\) | Proyectores ortogonales sobre el espacio columna de \\(\mathbf{X}\\) y sobre la recta de \\(\mathbf{1}\_N\\). |
+| \\(\chi'^2\_r(\delta)\\), \\(F'\_{r\_1, r\_2}(\delta)\\) | Distribuciones \\(\chi^2\\) y \\(F\\) no centrales con parámetro de no centralidad \\(\delta\\). |
+| \\(\mathbf{A}^{\top}\\), \\(\operatorname{tr}(\mathbf{A})\\), \\(\lvert\mathbf{A}\rvert\\) | Transpuesta, traza y determinante de una matriz. |
+
 ## Notación de puntos
 
 | Símbolo | Significado |

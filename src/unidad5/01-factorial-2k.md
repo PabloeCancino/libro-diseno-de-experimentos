@@ -1,6 +1,6 @@
 # 5.1 Diseños factoriales \\(2^k\\)
 
-Esta unidad es complementaria. Desarrolla los factoriales con todos los factores en dos niveles, que la Sección 4.4.2 presentó para \\(k = 3\\), y los diseños fraccionados que se derivan de ellos. Son los diseños más usados en la industria para las primeras etapas de un estudio, cuando hay muchos factores candidatos y se quiere identificar los pocos que importan. A esa tarea se le llama **cribado** de factores.
+Esta unidad es complementaria. Desarrolla los factoriales con todos los factores en dos niveles, que la Sección 4.4.2 presentó para \\(k = 3\\), y los diseños fraccionados que se derivan de ellos. Son los diseños más usados en la industria para las primeras etapas de un estudio, cuando hay muchos factores candidatos y se quiere identificar los pocos que importan. A esa tarea se le llama **cribado** de factores. La Sección 5.3 da el paso siguiente: una vez identificados los factores activos, localizar las condiciones de operación óptimas con la metodología de superficie de respuesta.
 
 ## 5.1.1 Notación y cálculo de efectos
 
@@ -107,6 +107,6 @@ tiene un grado de libertad, y si no hay curvatura, \\(SC\_{\text{Curv}}/CM\_E \s
 
 *Demostración.* Si la superficie es plana, \\(\mathbb{E}[\bar{y}\_F] = \mathbb{E}[\bar{y}\_C] = \beta\_0\\), y \\(\operatorname{Var}(\bar{y}\_F - \bar{y}\_C) = \sigma^2(1/n\_F + 1/n\_C)\\). Por lo tanto \\((\bar{y}\_F - \bar{y}\_C)^2/[\sigma^2(1/n\_F + 1/n\_C)] \sim \chi^2\_1\\), y \\(1/(1/n\_F + 1/n\_C) = n\_Fn\_C/(n\_F + n\_C)\\). La independencia respecto del error puro se debe a que este solo usa las desviaciones de las corridas centrales respecto de su media. \\(\blacksquare\\)
 
-Una curvatura significativa indica que algún término cuadrático es importante, y que el siguiente paso es un diseño de superficie de respuesta.
+Una curvatura significativa indica que algún término cuadrático es importante, y que el siguiente paso es un diseño de superficie de respuesta (Sección 5.3).
 
 > **Actividad 5.1.** Escriba las 16 filas de la matriz de diseño del Ejemplo 5.1 con las columnas \\(A\\), \\(B\\), \\(C\\), \\(D\\) y \\(AC\\). Calcule a mano el contraste de \\(AC\\) y compruebe el valor de la tabla.
