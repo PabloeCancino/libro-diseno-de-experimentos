@@ -59,6 +59,13 @@ La aleatorización reparte el efecto de las variables de ruido, pero no lo elimi
 
 Si el horno de convección y el túnel solo admiten cuatro charolas por día, cada día puede ser un bloque: en cada día se procesa una charola de cada método. Las diferencias entre días afectan por igual a los cuatro métodos y se pueden separar en el análisis.
 
+La Figura 1.1 compara los dos planes. A la izquierda está la aleatorización que produce el código de la Sección 1.5.2, con las corridas repartidas en días en el orden en que salieron: cinco de los seis días se quedan sin algún método, y si un día fue más húmedo que los otros, esa humedad se carga a los métodos que tocaron ese día. A la derecha, cada día recibe los cuatro métodos y la aleatorización solo decide el orden dentro del día.
+
+<figure class="figura">
+<img src="../img/unidad1/croquis-bloqueo.svg" alt="Dos rejillas de seis columnas (días) por cuatro filas (charolas). En la izquierda, completamente al azar, los métodos caen sin orden y cinco días carecen de algún método: el día 1 no tiene infrarrojo, el 2 no tiene convección, el 3 y el 4 no tienen túnel y el 5 no tiene infrarrojo. En la derecha, en bloques, cada columna contiene una vez cada método: solar, convección, túnel e infrarrojo." width="760">
+<figcaption><strong>Figura 1.1.</strong> Las 24 charolas del Ejemplo 1.1 en seis días de cuatro charolas. Izquierda: diseño completamente al azar (semilla 264, como en el código de la Sección 1.5.2). Derecha: cada día es un bloque con los cuatro métodos en orden aleatorio. Generada con <code>graficas/u1_croquis_bloqueo.py</code>.</figcaption>
+</figure>
+
 La ventaja del bloqueo se aprecia en el caso más simple, dos tratamientos y bloques de tamaño dos.
 
 **Proposición 1.4.** Sean \\((Y\_{1j}, Y\_{2j})\\) las respuestas de los tratamientos 1 y 2 en el bloque \\(j\\), con \\(\text{Var}(Y\_{1j}) = \text{Var}(Y\_{2j}) = \sigma^2\\) y correlación \\(\rho > 0\\) inducida por el bloque. Entonces la diferencia \\(D\_j = Y\_{1j} - Y\_{2j}\\) cumple

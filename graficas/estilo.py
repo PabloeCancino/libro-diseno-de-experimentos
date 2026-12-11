@@ -20,7 +20,11 @@ AZUL = "#257de0"
 NARANJA = "#f47230"
 AQUA = "#00b894"
 AMARILLO = "#f2a600"
-CATEGORICOS = [AZUL, NARANJA, AQUA, AMARILLO]
+ROSA = "#ee7fac"
+CATEGORICOS = [AZUL, NARANJA, AQUA, AMARILLO, ROSA]
+METODOS = ["Solar", "Conveccion", "Tunel", "Infrarrojo"]
+NOMBRES_METODOS = {"Solar": "Solar", "Conveccion": "Convección", "Tunel": "Túnel",
+                   "Infrarrojo": "Infrarrojo"}
 TEXTO = "#191919"
 TEXTO_2 = "#666666"
 REJILLA = "#e6e6e6"

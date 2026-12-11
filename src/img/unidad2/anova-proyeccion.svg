@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="425.995021pt" height="172.288033pt" viewBox="0 0 425.995021 172.288033" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 172.288033 
+L 425.995021 172.288033 
+L 425.995021 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 15.91377 144.528197 
+L 317.142295 144.528197 
+L 378.064918 73.451803 
+L 76.836393 73.451803 
+z
+" clip-path="url(#pc3c8795bf9)" style="fill: #eef5fe; stroke: #666666; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 253.512 107.297705 
+L 253.512 97.820852 
+L 262.988852 97.820852 
+" clip-path="url(#pc3c8795bf9)" style="fill: none; stroke: #191919; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #666666" x="317.142295" y="155.788299" transform="rotate(-0 317.142295 155.788299)">subespacio de los tratamientos (ortogonal a 1, dimensión k − 1 = 2)</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 59.913443 107.297705 
+Q 161.451148 107.297705 260.752784 107.297705 
+" style="fill: none; stroke: #257de0; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 254.352784 104.097705 
+L 260.752784 107.297705 
+L 254.352784 110.497705 
+z
+" style="fill: #257de0; stroke: #257de0; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 262.988852 107.297705 
+Q 262.988852 65.84511 262.988852 26.628584 
+" style="fill: none; stroke: #f47230; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 259.788852 33.028584 
+L 262.988852 26.628584 
+L 266.188852 33.028584 
+z
+" style="fill: #f47230; stroke: #f47230; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 59.913443 107.297705 
+Q 161.451148 65.84511 260.918656 25.23767 
+" style="fill: none; stroke: #191919; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 253.783921 24.694019 
+L 260.918656 25.23767 
+L 256.202893 30.619267 
+z
+" style="fill: #191919; stroke: #191919; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; text-anchor: end; fill: #191919" x="54.836557" y="118.956869" transform="rotate(-0 54.836557 118.956869)">0</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #191919" transform="translate(86.487241 121.558668)">(P − P₁)Y = (−3, −3, 0, 0, 3, 3)ᵀ</text>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #191919" transform="translate(87.332593 133.002829)">‖·‖² = SC de tratamientos = 36</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #191919" transform="translate(269.081115 62.590804)">(I − P)Y = (−1, 1, −1, 1, −1, 1)ᵀ</text>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #191919" transform="translate(269.081115 74.034964)">‖·‖² = SC del error = 6</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #191919" transform="translate(111.918285 39.32173)">Y − Ȳ··1</text>
+    <text style="font-size: 9.5px; font-family: 'DejaVu Sans', 'Arial', 'Helvetica', sans-serif; fill: #191919" transform="translate(55.783676 50.765891)">‖·‖² = SC total = 42</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m8c959f46d4" d="M 0 2.345208 
+C 0.621956 2.345208 1.218523 2.098102 1.658312 1.658312 
+C 2.098102 1.218523 2.345208 0.621956 2.345208 0 
+C 2.345208 -0.621956 2.098102 -1.218523 1.658312 -1.658312 
+C 1.218523 -2.098102 0.621956 -2.345208 0 -2.345208 
+C -0.621956 -2.345208 -1.218523 -2.098102 -1.658312 -1.658312 
+C -2.098102 -1.218523 -2.345208 -0.621956 -2.345208 0 
+C -2.345208 0.621956 -2.098102 1.218523 -1.658312 1.658312 
+C -1.218523 2.098102 -0.621956 2.345208 0 2.345208 
+z
+" style="stroke: #191919"/>
+    </defs>
+    <g clip-path="url(#pc3c8795bf9)">
+     <use xlink:href="#m8c959f46d4" x="59.913443" y="107.297705" style="fill: #191919; stroke: #191919"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc3c8795bf9">
+   <rect x="5.76" y="5.76" width="412.92" height="160.768033"/>
+  </clipPath>
+ </defs>
+</svg>

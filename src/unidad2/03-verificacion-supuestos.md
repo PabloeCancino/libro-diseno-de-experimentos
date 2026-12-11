@@ -44,7 +44,12 @@ Para el Ejemplo 2.1 los residuos van de \\(-0.867\\) a \\(0.933\\) y los residuo
 | Varianza constante | Bartlett | \\(\chi^2\_0 = 1.02\\) | 0.796 |
 | Varianza constante | Levene (media) | \\(F = 0.58\\) | 0.634 |
 
-Ninguna prueba rechaza su hipótesis nula al 5 %. Junto con las gráficas del laboratorio (Sección 2.7), concluimos que el modelo es adecuado y que las conclusiones de las Secciones 2.1 y 2.2 son confiables.
+Ninguna prueba rechaza su hipótesis nula al 5 %. La Figura 2.3 muestra cómo se ven las gráficas cuando los supuestos se cumplen: los residuos forman una banda horizontal de ancho parejo en los cuatro métodos, todos dentro de \\(\pm 2\sqrt{CM\_E}\\), y en la gráfica Q-Q siguen la recta sin curvatura. Junto con las gráficas del laboratorio (Sección 2.7), concluimos que el modelo es adecuado y que las conclusiones de las Secciones 2.1 y 2.2 son confiables.
+
+<figure class="figura">
+<img src="../img/unidad2/residuos-ejemplo-2-1.svg" alt="Dos paneles. Izquierda: residuos contra valores ajustados, con los cuatro métodos en 10.2, 12.0, 12.2 y 14.7; los residuos van de −0.87 a 0.93 con la misma dispersión en todos los métodos y quedan entre las líneas de más y menos dos raíz de CME. Derecha: gráfica Q-Q con los 24 residuos ordenados alineados sobre una recta." width="760">
+<figcaption><strong>Figura 2.3.</strong> Residuos del Ejemplo 2.1. Izquierda: residuos contra valores ajustados, con las líneas \(\pm 2\sqrt{CM_E}\). Derecha: gráfica Q-Q; la recta discontinua es la que seguirían errores \(\mathcal{N}(0, CM_E)\). Generada con <code>graficas/u2_residuos_supuestos.py</code>.</figcaption>
+</figure>
 
 ## 2.3.5 ¿Qué hacer si los supuestos no se cumplen?
 
@@ -131,7 +136,12 @@ La pendiente de \\(\ln s\_i\\) contra \\(\ln\bar{y}\_i\\) es \\(\hat{\alpha} = 0
 | \\(\sqrt{y}\\) | 0.981 | 0.986 | 0.943 | 187.8 |
 | \\(\ln y\\) | 0.192 | 0.009 | 0.002 | 82.1 |
 
-En la escala de la raíz cuadrada los supuestos se cumplen sin reservas. El logaritmo corrige de más: ahora son los empaques con pocos mohos los que tienen mayor varianza. En este ejemplo la conclusión principal, que los empaques difieren, no cambia con la escala; lo que sí cambia es la validez de las comparaciones múltiples, que dependen de un \\(CM\_E\\) común.
+En la escala de la raíz cuadrada los supuestos se cumplen sin reservas, y la Figura 2.4 lo hace visible: en la escala original los residuos forman el embudo de la Sección 2.3.2, estrechos en el empaque al vacío y muy dispersos en la charola abierta; con \\(\sqrt{y}\\) la banda tiene el mismo ancho en los cuatro empaques. El logaritmo corrige de más: ahora son los empaques con pocos mohos los que tienen mayor varianza. En este ejemplo la conclusión principal, que los empaques difieren, no cambia con la escala; lo que sí cambia es la validez de las comparaciones múltiples, que dependen de un \\(CM\_E\\) común.
+
+<figure class="figura">
+<img src="../img/unidad2/residuos-mohos-escalas.svg" alt="Dos paneles con los residuos estandarizados del Ejemplo 2.2 contra la media de cada empaque. En la escala original la dispersión crece con la media: los residuos del empaque al vacío están entre −0.7 y 0.5 y los de la charola abierta entre −1.5 y 3. En la escala de la raíz cuadrada los cuatro empaques tienen una dispersión parecida, entre −2 y 2." width="760">
+<figcaption><strong>Figura 2.4.</strong> Residuos estandarizados del Ejemplo 2.2 contra los valores ajustados, en la escala original y en la raíz cuadrada. La línea vertical de cada grupo marca su rango. Generada con <code>graficas/u2_residuos_mohos.py</code>.</figcaption>
+</figure>
 
 ## 2.3.9 Cómo informar los resultados
 

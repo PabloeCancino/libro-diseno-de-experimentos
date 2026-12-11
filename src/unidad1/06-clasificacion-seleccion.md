@@ -34,7 +34,7 @@ La elección de un diseño depende de cinco preguntas:
 4. **¿Qué fuentes de ruido conocidas hay?** Cada una que pueda identificarse es candidata a bloque.
 5. **¿Cuántas corridas permiten el tiempo y el presupuesto?** Esto limita el número de réplicas y puede obligar a fraccionar.
 
-El diagrama de la Figura 1.1 resume la decisión para los diseños de este curso. Cada hoja lleva a la sección donde se estudia ese diseño.
+El diagrama de la Figura 1.2 resume la decisión para los diseños de este curso. Cada hoja lleva a la sección donde se estudia ese diseño.
 
 <figure class="figura">
 
@@ -59,7 +59,7 @@ flowchart TD
   click FF "../unidad5/02-factorial-fraccionado.html" "Ir a la Sección 5.2"
 ```
 
-<figcaption><strong>Figura 1.1.</strong> Elección del diseño según el número de factores de interés, las fuentes de ruido que se bloquean y las corridas disponibles. DCA: diseño completamente al azar; DBCA: diseño en bloques completos al azar. Cada hoja es un enlace a la sección correspondiente.</figcaption>
+<figcaption><strong>Figura 1.2.</strong> Elección del diseño según el número de factores de interés, las fuentes de ruido que se bloquean y las corridas disponibles. DCA: diseño completamente al azar; DBCA: diseño en bloques completos al azar. Cada hoja es un enlace a la sección correspondiente.</figcaption>
 </figure>
 
 > **Actividad 1.6.** Dibuje en su cuaderno una versión ampliada del diagrama anterior que incluya los diseños de superficie de respuesta y de mezclas. Para cada hoja del diagrama escriba un ejemplo de su área de interés.

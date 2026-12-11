@@ -46,6 +46,13 @@ Los efectos principales quedan confundidos solo con interacciones triples, que s
 
 Con la mitad de las corridas se identifican los mismos factores activos. La cadena \\(AC + BD\\) es grande, y los datos de la fracción no pueden decir cuál de las dos interacciones es la responsable. El **principio de herencia** lo resuelve: una interacción suele ser activa cuando lo son sus factores, y como \\(A\\) y \\(C\\) son activos y \\(D\\) no lo es, la interpretación natural es \\(AC\\). Si la duda importara, se correría la otra mitad, como se explica en la Sección 5.2.5.
 
+La Figura 5.3 muestra qué corridas se eligieron. En cada uno de los dos cubos quedan cuatro vértices, ninguno vecino de otro, de modo que cada arista del cubo tiene exactamente un vértice de la fracción. Por eso cada factor aparece cuatro veces en su nivel alto y cuatro en su nivel bajo, y los efectos principales se siguen estimando con columnas balanceadas.
+
+<figure class="figura">
+<img src="../img/unidad5/fraccion-2k1-secado.svg" alt="Dos cubos con los factores A, B y C, uno sin pretratamiento y otro con ácido cítrico. En el primero están marcados los vértices (1) con 8.5 h, ab con 5.4, ac con 7.9 y bc con 10.0; en el segundo, ad con 6.8, bd con 7.4, cd con 11.0 y abcd con 6.9. Los otros ocho vértices quedan huecos." width="760">
+<figcaption><strong>Figura 5.3.</strong> La fracción un medio \(I = ABCD\) del Ejemplo 5.2 dentro del factorial \(2^4\) del Ejemplo 5.1. Los vértices llenos son las ocho corridas de la fracción, con su tiempo de secado (h). Generada con <code>graficas/u5_fraccion_2k1.py</code>.</figcaption>
+</figure>
+
 ## 5.2.3 Fracciones más pequeñas y resolución
 
 Una fracción \\(1/2^p\\) de un \\(2^k\\), que se denota \\(2^{k-p}\\), se construye escribiendo un factorial completo en \\(k - p\\) factores y definiendo los \\(p\\) restantes con \\(p\\) generadores independientes. La relación definidora contiene los \\(p\\) generadores y todos sus productos: \\(2^p - 1\\) palabras en total. Cada efecto tiene \\(2^p - 1\\) alias.

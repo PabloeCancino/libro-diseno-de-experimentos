@@ -135,6 +135,13 @@ ER = \frac{4(1.437) + 5(3)(0.0954)}{19(0.0954)} = 3.96,
 
 de modo que un DCA habría necesitado cerca de cuatro veces más charolas.
 
+La Figura 3.1 muestra de dónde viene la ganancia. Analizados como DCA, los residuos de un mismo lote se agrupan: los del lote 2 quedan todos por debajo de cero y los del lote 3 todos por encima, porque la diferencia entre lotes se quedó en el error. Al restar el efecto de cada lote, los residuos del DBCA se reparten alrededor de cero sin ese patrón y su dispersión se reduce.
+
+<figure class="figura">
+<img src="../img/unidad3/bloqueo-residuos.svg" alt="Dos columnas de 20 residuos coloreados por lote. Como DCA, con cuadrado medio del error 0.4308, los residuos van de −0.86 a 1.04 y se agrupan por lote: el lote 2 entre −0.86 y −0.74, el lote 3 entre 0.6 y 1.04. Como DBCA, con cuadrado medio del error 0.0954, los residuos van de −0.54 a 0.41 y los lotes se mezclan alrededor de cero." width="680">
+<figcaption><strong>Figura 3.1.</strong> Residuos del Ejemplo 3.1 analizado como DCA (\(Y_{ij} - \bar{Y}_{i\cdot}\)) y como DBCA (\(Y_{ij} - \bar{Y}_{i\cdot} - \bar{Y}_{\cdot j} + \bar{Y}_{\cdot\cdot}\)). El color indica el lote. Generada con <code>graficas/u3_bloqueo_residuos.py</code>.</figcaption>
+</figure>
+
 El cociente \\(CM\_B/CM\_E = 15.06\\) indica que los lotes realmente difieren. Bajo el modelo de la Definición 3.2, con bloques fijos y errores normales, ese cociente tiene distribución \\(F\_{b-1,\,(k-1)(b-1)}\\) cuando los efectos de bloque son nulos, de modo que la prueba existe como prueba del modelo. Lo que la aleatorización no respalda es una lectura causal: los tratamientos se asignaron al azar dentro de cada bloque, pero los lotes no se asignaron al azar a nada, y una diferencia entre ellos puede deberse a cualquier cosa que distinga a un lote de otro. Por eso el cociente se usa sobre todo como indicador de que el bloqueo fue útil.
 
 ## 3.1.6 Observaciones
