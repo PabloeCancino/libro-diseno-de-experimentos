@@ -131,6 +131,13 @@ el Teorema 5.2 da \\(\mathbf{x}\_s = (0.506, -0.480)\\), es decir, 67.5 °C y 3.
 
 La superficie cae el doble de rápido en la dirección de \\(w\_1\\) que en la de \\(w\_2\\). El vector propio de \\(\lambda\_2 = -0.325\\) es \\((0.628, -0.778)\\) en unidades codificadas: aumentar la temperatura a la vez que se adelgaza la rebanada, o al revés, cuesta poca aceptación. Esto le da margen a la planta: si conviene secar más rápido (más temperatura, rebanada más delgada, como pedía el Ejemplo 5.1), puede moverse a lo largo de esa dirección con una pérdida pequeña de calidad. Un desplazamiento de media unidad codificada en esa dirección reduce la aceptación predicha en apenas \\(0.325 \cdot 0.25 = 0.08\\) puntos.
 
+La Figura 5.3 reúne el ejemplo completo: las trece corridas del diseño, las curvas de nivel del modelo ajustado y el punto estacionario. Las elipses son alargadas porque los dos valores propios son distintos, y su eje largo es la dirección del vector propio de \\(\lambda\_2\\), donde la aceptación baja despacio.
+
+<figure class="figura">
+<img src="../img/unidad5/superficie-ccd.svg" alt="Curvas de nivel elípticas de la aceptación predicha, con temperatura de 56 a 74 °C en el eje horizontal y grosor de 2.3 a 5.7 mm en el vertical. Los cuatro puntos factoriales en las esquinas del cuadrado de 60 a 70 °C y 3 a 5 mm, cuatro puntos axiales sobre una circunferencia y el punto central en 65 °C y 4 mm. El máximo está en 67.5 °C y 3.5 mm con valor 7.39. Una línea discontinua cruza el máximo en diagonal, de arriba a la izquierda hacia abajo a la derecha, a lo largo del eje largo de las elipses." width="600">
+<figcaption><strong>Figura 5.3.</strong> Superficie de respuesta del Ejemplo 5.4: curvas de nivel del modelo de segundo orden, diseño central compuesto rotable y punto estacionario. La línea discontinua sigue la cresta: más temperatura con rebanada más delgada, o al revés, cuesta poca aceptación. Generada con <code>graficas/u5_superficie_ccd.py</code>, que ajusta el modelo desde <code>datos/u5_ccd_aceptacion.csv</code>.</figcaption>
+</figure>
+
 ## 5.3.6 Alcances
 
 El ejemplo muestra el ciclo completo con dos factores. Con más factores, el DCC se construye sobre una fracción de resolución V para ahorrar corridas, y existen alternativas como los diseños de Box-Behnken, que evitan las combinaciones extremas de todos los factores a la vez. Cuando hay varias respuestas, como aceptación, tiempo de secado y costo, se combinan mediante funciones de deseabilidad. Estos temas, y la teoría de la optimalidad de diseños, se estudian en los textos especializados citados en el Apéndice D. Los cálculos de esta sección se reproducen en el laboratorio (Sección 5.4.6).

@@ -54,7 +54,12 @@ Aumentar la temperatura reduce la retención, pero la reducción es de 19.6 punt
 
 La **gráfica de interacción** coloca los niveles de un factor en el eje horizontal y dibuja una línea por cada nivel del otro factor, uniendo las respuestas medias. Líneas paralelas indican ausencia de interacción; líneas con pendientes distintas, interacción; líneas que se cruzan, interacción fuerte, en la que el factor puede invertir su efecto.
 
-Con los datos del Ejemplo 4.1, la línea de 3 mm baja de 78.5 a 58.9 y la de 5 mm baja de 75.1 a 66.8. A 55 °C la rebanada delgada retiene más vitamina; a 75 °C ocurre lo contrario. Las líneas se cruzan, y por eso ninguna afirmación del tipo «el grosor de 3 mm es mejor» es válida sin decir a qué temperatura.
+Con los datos del Ejemplo 4.1 (Figura 4.1), la línea de 3 mm baja de 78.5 a 58.9 y la de 5 mm baja de 75.1 a 66.8. A 55 °C la rebanada delgada retiene más vitamina; a 75 °C ocurre lo contrario. Las líneas se cruzan, y por eso ninguna afirmación del tipo «el grosor de 3 mm es mejor» es válida sin decir a qué temperatura.
+
+<figure class="figura">
+<img src="../img/unidad4/interaccion-vitc.svg" alt="Gráfica de interacción con la temperatura en el eje horizontal (55 y 75 °C) y la retención de vitamina C en el vertical. La línea de 3 mm baja de 78.5 a 58.9; la de 5 mm baja de 75.1 a 66.8. Las dos líneas se cruzan entre las dos temperaturas." width="560">
+<figcaption><strong>Figura 4.1.</strong> Gráfica de interacción del Ejemplo 4.1. Las líneas se cruzan: el grosor que conviene depende de la temperatura. Generada con <code>graficas/u4_interaccion_vitc.py</code> a partir de las medias de celda de <code>datos/u4_vitc_temp_grosor.csv</code>.</figcaption>
+</figure>
 
 En el laboratorio (Sección 4.7) se construyen estas gráficas con `statsmodels`.
 

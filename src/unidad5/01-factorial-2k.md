@@ -79,6 +79,13 @@ Con el Teorema 5.1 (\\(n = 1\\), \\(k = 4\\), divisor 8 para los efectos y 16 pa
 
 *Método de Lenth.* La mediana de los quince valores absolutos es 0.075, de modo que \\(s\_0 = 0.1125\\). Excluyendo los efectos mayores que \\(2.5 s\_0 = 0.281\\) (que son \\(A\\), \\(B\\), \\(C\\) y \\(AC\\)), la mediana de los once restantes es 0.05 y \\(PSE = 0.075\\). Con \\(d = 5\\), \\(t\_{0.025,\\,5} = 2.571\\) y \\(ME = 0.193\\); con \\(\gamma = (1 - 0.95^{1/15})/2 = 0.0017\\), \\(t\_{\gamma,\\,5} = 5.219\\) y \\(SME = 0.391\\). Los efectos \\(A\\), \\(B\\), \\(C\\) y \\(AC\\) superan ambos márgenes; ningún otro supera siquiera \\(ME\\).
 
+La gráfica seminormal de la Figura 5.1 dice lo mismo a simple vista. Los once efectos pequeños se apilan junto al origen sobre la recta de pendiente \\(1/PSE\\), como corresponde a puro ruido, y los cuatro activos quedan aislados a la derecha, lejos de ambos márgenes.
+
+<figure class="figura">
+<img src="../img/unidad5/seminormal-lenth.svg" alt="Gráfica seminormal de los quince efectos. Once puntos huecos se alinean cerca del origen sobre una recta discontinua empinada. Cuatro puntos azules, AC (−0.725), B (−1.125), C (+1.900) y A (−2.475), quedan a la derecha de las líneas verticales ME = 0.193 y SME = 0.391." width="640">
+<figcaption><strong>Figura 5.1.</strong> Gráfica seminormal de los efectos del Ejemplo 5.1 con los márgenes de Lenth. La recta discontinua es la que seguirían los efectos si todos fueran nulos. Generada con <code>graficas/u5_seminormal_lenth.py</code>, que también recalcula los efectos y los márgenes desde <code>datos/u5_secado_2k.csv</code>.</figcaption>
+</figure>
+
 *Modelo ajustado.* Con los coeficientes iguales a la mitad de los efectos,
 
 \\[
@@ -92,6 +99,13 @@ Al agrupar los once efectos restantes en el error se obtiene \\(SC\_E = 0.1625\\
 ## 5.1.5 Proyección
 
 Como \\(D\\) y todas sus interacciones resultaron inactivos, el diseño se puede leer como un factorial \\(2^3\\) en \\(A\\), \\(B\\) y \\(C\\) con dos réplicas: los dos niveles de \\(D\\) hacen el papel de réplicas. Esta propiedad de **proyección** es general: un factorial \\(2^k\\) en el que solo \\(h\\) factores son activos se proyecta en un factorial \\(2^h\\) completo con \\(2^{k-h}\\) réplicas, que permite estimar el error.
+
+En la Figura 5.2 cada vértice del cubo lleva los dos tiempos observados, sin y con pretratamiento, y en todos los vértices difieren a lo más en 0.3 h. El cubo también deja ver la interacción \\(AC\\): sobre la cara de abajo (3 mm) pasar de 60 a 70 °C ahorra cerca de 1.8 h, y sobre la de arriba (5 mm), más de 3 h.
+
+<figure class="figura">
+<img src="../img/unidad5/cubo-2k-secado.svg" alt="Cubo con los factores A (temperatura), B (aire) y C (grosor) en sus aristas. En cada vértice dos tiempos de secado, sin y con pretratamiento: (1) 8.5 y 8.5; a 6.9 y 6.8; b 7.4 y 7.4; ab 5.4 y 5.7; c 11.3 y 11.0; ac 7.9 y 7.8; bc 10.0 y 10.0; abc 6.9 y 6.9." width="640">
+<figcaption><strong>Figura 5.2.</strong> El Ejemplo 5.1 proyectado en un factorial \(2^3\) con \(A\), \(B\) y \(C\). Los dos niveles de \(D\) funcionan como réplicas. Generada con <code>graficas/u5_cubo_2k.py</code>.</figcaption>
+</figure>
 
 ## 5.1.6 Puntos centrales
 
