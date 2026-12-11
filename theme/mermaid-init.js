@@ -8,6 +8,7 @@
   "use strict";
 
   var TEMAS_OSCUROS = ["navy", "coal", "ayu"];
+  var ESPERA_MAXIMA_MS = 10000; // tiempo de carga de la biblioteca antes de mostrar el código
   var bloques = [];
 
   function temaOscuro() {
@@ -69,11 +70,12 @@
     if (window.console) console.warn("Mermaid no pudo dibujar un diagrama:", error);
   }
 
-  // Si la biblioteca no carga, se vuelve a mostrar el código fuente del diagrama.
+  // Si la biblioteca no carga, o tarda demasiado, se vuelve a mostrar el código
+  // fuente con su formato. Si llega después, dibujarAhora oculta de nuevo el código.
   function mostrarFuentes() {
-    bloques.forEach(function (b) { b.contenedor.remove(); });
-    document.querySelectorAll("pre.mermaid-fuente").forEach(function (pre) {
-      pre.classList.remove("mermaid-fuente");
+    bloques.forEach(function (b) {
+      b.contenedor.hidden = true;
+      b.pre.classList.remove("mermaid-fuente");
     });
   }
 
@@ -81,8 +83,9 @@
     var raiz = typeof path_to_root === "string" ? path_to_root : "";
     var script = document.createElement("script");
     script.src = raiz + "js/mermaid.min.js";
-    script.onload = listo;
-    script.onerror = mostrarFuentes;
+    var espera = setTimeout(mostrarFuentes, ESPERA_MAXIMA_MS);
+    script.onload = function () { clearTimeout(espera); listo(); };
+    script.onerror = function () { clearTimeout(espera); mostrarFuentes(); };
     document.head.appendChild(script);
   }
 
