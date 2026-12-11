@@ -48,7 +48,7 @@ Ninguna prueba rechaza su hipótesis nula al 5 %. La Figura 2.3 muestra cómo se
 
 <figure class="figura">
 <img src="../img/unidad2/residuos-ejemplo-2-1.svg" alt="Dos paneles. Izquierda: residuos contra valores ajustados, con los cuatro métodos en 10.2, 12.0, 12.2 y 14.7; los residuos van de −0.87 a 0.93 con la misma dispersión en todos los métodos y quedan entre las líneas de más y menos dos raíz de CME. Derecha: gráfica Q-Q con los 24 residuos ordenados alineados sobre una recta." width="760">
-<figcaption><strong>Figura 2.3.</strong> Residuos del Ejemplo 2.1. Izquierda: residuos contra valores ajustados, con las líneas \(\pm 2\sqrt{CM_E}\). Derecha: gráfica Q-Q; la recta discontinua es la que seguirían errores \(\mathcal{N}(0, CM_E)\). Generada con <code>graficas/u2_residuos_supuestos.py</code>.</figcaption>
+<figcaption><strong>Figura 2.3.</strong> Residuos del Ejemplo 2.1. Izquierda: residuos contra valores ajustados, con las líneas \(\pm 2\sqrt{CM_E}\). Derecha: gráfica Q-Q; la recta discontinua es la que seguirían los residuos con errores \(\mathcal{N}(0, CM_E)\); su pendiente es \(\sqrt{(1 - 1/6)\,CM_E}\) porque cada residuo resta la media de seis charolas. Generada con <code>graficas/u2_residuos_supuestos.py</code>.</figcaption>
 </figure>
 
 ## 2.3.5 ¿Qué hacer si los supuestos no se cumplen?

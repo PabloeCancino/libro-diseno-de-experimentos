@@ -38,10 +38,12 @@ ax1.set_xlabel("Valor ajustado Ȳᵢ· (%)")
 ax1.set_ylabel("Residuo eᵢⱼ (%)")
 ax1.set_title("Residuos contra ajustados", color=TEXTO)
 
-# Gráfica Q-Q con la recta que seguirían errores N(0, CME).
+# Gráfica Q-Q con la recta que seguirían los residuos si los errores son N(0, σ²), con σ² ≈ CME.
+# Cada residuo resta la media de seis charolas, así que su desviación estándar es √((1 − 1/6)·CME).
+s_res = np.sqrt((1 - 1 / 6) * cme)
 orden = np.sort(residuo.to_numpy())
 z = stats.norm.ppf((np.arange(1, N + 1) - 0.5) / N)
-ax2.plot([-2.3, 2.3], [-2.3 * s, 2.3 * s], color=TEXTO_2, lw=1, ls=(0, (5, 4)))
+ax2.plot([-2.3, 2.3], [-2.3 * s_res, 2.3 * s_res], color=TEXTO_2, lw=1, ls=(0, (5, 4)))
 ax2.scatter(z, orden, s=40, color=AZUL, edgecolor="white", linewidth=1.1, zorder=3)
 ax2.set_xlabel("Cuantil normal estándar")
 ax2.set_ylabel("Residuo ordenado (%)")
