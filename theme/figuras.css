@@ -1,0 +1,53 @@
+/* Figuras del libro: centradas, con pie numerado y legibles en todos los temas. */
+
+figure.figura {
+  margin: 1.75em auto;
+  text-align: center;
+  max-width: 100%;
+}
+
+figure.figura img,
+figure.figura svg,
+figure.figura .mermaid {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  height: auto;
+}
+
+figure.figura figcaption {
+  margin-top: 0.6em;
+  font-size: 0.9em;
+  line-height: 1.45;
+  color: var(--fg);
+  opacity: 0.85;
+  text-align: left;
+  max-width: 42em;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+figure.figura figcaption strong {
+  opacity: 1;
+}
+
+/* Las imágenes generadas con Python tienen fondo blanco: en los temas oscuros
+   se presentan sobre una tarjeta clara para que no aparezcan como un recuadro brusco. */
+html.navy figure.figura img,
+html.coal figure.figura img,
+html.ayu figure.figura img {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+/* Mermaid: mientras carga, el código fuente queda oculto para que no parpadee. */
+pre.mermaid-fuente {
+  display: none;
+}
+
+@media print {
+  figure.figura {
+    break-inside: avoid;
+  }
+}

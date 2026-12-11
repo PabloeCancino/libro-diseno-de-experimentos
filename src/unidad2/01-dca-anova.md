@@ -157,6 +157,13 @@ SC\_E = 66.425 - 59.818 = 6.607.
 
 Como \\(F\_0 = 60.36\\) es mucho mayor que \\(F\_{0.05,\\,3,\\,20} = 3.10\\), se rechaza \\(H\_0\\): al menos un método produce una humedad residual media distinta. El análisis no dice todavía cuáles métodos difieren entre sí; para eso se usan las comparaciones múltiples de la Sección 2.2.
 
+La Figura 2.1 muestra de dónde sale un cociente tan grande. Las medias de los métodos (segmentos negros) se alejan mucho de la media global (línea discontinua), mientras que las charolas de un mismo método quedan cerca de su media. Para la charola solar con 15.6 % de humedad, la desviación total respecto de \\(\bar{Y}\_{\cdot\cdot}\\) se parte en un tramo entre tratamientos, \\(\bar{Y}\_{1\cdot} - \bar{Y}\_{\cdot\cdot}\\), y uno dentro del tratamiento, \\(Y\_{1j} - \bar{Y}\_{1\cdot}\\). El Teorema 2.1 dice que, al elevar al cuadrado y sumar sobre todas las charolas, los dos tramos dan \\(SC\_{Trat}\\) y \\(SC\_E\\).
+
+<figure class="figura">
+<img src="../img/unidad2/anova-descomposicion.svg" alt="Humedad residual de las 24 charolas agrupadas por método. Solar queda arriba, alrededor de 14.7 %; convección y túnel cerca de 12 %; infrarrojo abajo, cerca de 10.2 %. Una línea discontinua marca la media global, 12.275 %. Para la charola solar de 15.6 % una flecha larga va de la media global a la media solar (entre tratamientos) y otra corta de la media solar a la observación (dentro)." width="720">
+<figcaption><strong>Figura 2.1.</strong> Humedad residual por método en el Ejemplo 2.1, con la media de cada método y la media global. Las flechas descomponen la desviación de una observación en su parte entre tratamientos y su parte dentro del tratamiento. Generada con <code>graficas/u2_anova_descomposicion.py</code>.</figcaption>
+</figure>
+
 ## 2.1.7 Estimación de los parámetros
 
 Los estimadores de mínimos cuadrados de los parámetros del modelo son

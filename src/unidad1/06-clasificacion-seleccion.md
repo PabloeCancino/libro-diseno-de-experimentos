@@ -34,21 +34,32 @@ La elección de un diseño depende de cinco preguntas:
 4. **¿Qué fuentes de ruido conocidas hay?** Cada una que pueda identificarse es candidata a bloque.
 5. **¿Cuántas corridas permiten el tiempo y el presupuesto?** Esto limita el número de réplicas y puede obligar a fraccionar.
 
-El siguiente diagrama resume la decisión para los diseños de este curso.
+El diagrama de la Figura 1.1 resume la decisión para los diseños de este curso. Cada hoja lleva a la sección donde se estudia ese diseño.
 
-```text
-                       ¿Cuántos factores de interés?
-                      /                              \
-                  Uno                              Dos o más
-                   |                                    |
-     ¿Fuentes de ruido a bloquear?             ¿Cuántas corridas posibles?
-     /        |          |        \              /                  \
- Ninguna     Una        Dos       Tres     Suficientes          Pocas, k grande
-    |         |          |          |           |                      |
-   DCA       DBCA    Cuadro     Cuadro     Factorial            Factorial
-                     latino   grecolatino  completo            fraccionado
+<figure class="figura">
+
+```mermaid
+flowchart TD
+  accTitle: Árbol de decisión para elegir un diseño experimental
+  accDescr: Con un factor de interés, el número de fuentes de ruido a bloquear lleva a DCA, DBCA, cuadro latino o cuadro grecolatino. Con dos o más factores, el número de corridas posibles lleva a un factorial completo o a uno fraccionado.
+  Q1{"¿Cuántos factores<br/>de interés?"}
+  Q1 -->|Uno| Q2{"¿Fuentes de ruido<br/>a bloquear?"}
+  Q1 -->|Dos o más| Q3{"¿Cuántas corridas<br/>posibles?"}
+  Q2 -->|Ninguna| DCA["DCA<br/><small>Unidad 2</small>"]
+  Q2 -->|Una| DBCA["DBCA<br/><small>Sección 3.1</small>"]
+  Q2 -->|Dos| CL["Cuadro latino<br/><small>Sección 3.2</small>"]
+  Q2 -->|Tres| CGL["Cuadro grecolatino<br/><small>Sección 3.3</small>"]
+  Q3 -->|Suficientes| FC["Factorial completo<br/><small>Unidad 4 y Sección 5.1</small>"]
+  Q3 -->|"Pocas, k grande"| FF["Factorial fraccionado<br/><small>Sección 5.2</small>"]
+  click DCA "../unidad2/01-dca-anova.html" "Ir a la Unidad 2"
+  click DBCA "../unidad3/01-bloques-completos-azar.html" "Ir a la Sección 3.1"
+  click CL "../unidad3/02-cuadro-latino.html" "Ir a la Sección 3.2"
+  click CGL "../unidad3/03-cuadro-grecolatino.html" "Ir a la Sección 3.3"
+  click FC "../unidad4/01-conceptos-basicos.html" "Ir a la Unidad 4"
+  click FF "../unidad5/02-factorial-fraccionado.html" "Ir a la Sección 5.2"
 ```
 
-DCA: diseño completamente al azar; DBCA: diseño en bloques completos al azar.
+<figcaption><strong>Figura 1.1.</strong> Elección del diseño según el número de factores de interés, las fuentes de ruido que se bloquean y las corridas disponibles. DCA: diseño completamente al azar; DBCA: diseño en bloques completos al azar. Cada hoja es un enlace a la sección correspondiente.</figcaption>
+</figure>
 
 > **Actividad 1.6.** Dibuje en su cuaderno una versión ampliada del diagrama anterior que incluya los diseños de superficie de respuesta y de mezclas. Para cada hoja del diagrama escriba un ejemplo de su área de interés.
