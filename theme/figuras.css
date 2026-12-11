@@ -39,6 +39,7 @@ html.ayu figure.figura img {
   background: #ffffff;
   border-radius: 8px;
   padding: 10px;
+  box-sizing: border-box; /* el relleno no suma ancho: no desborda en pantallas angostas */
 }
 
 /* Mermaid: mientras carga, el código fuente queda oculto para que no parpadee. */

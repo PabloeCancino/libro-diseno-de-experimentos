@@ -30,7 +30,15 @@
     return bloques.length > 0;
   }
 
+  // Los dibujos se encadenan: si el lector cambia de tema dos veces seguidas,
+  // el segundo espera al primero y el resultado final corresponde al tema vigente.
+  var cola = Promise.resolve();
+
   function dibujar() {
+    cola = cola.then(dibujarAhora, dibujarAhora);
+  }
+
+  function dibujarAhora() {
     window.mermaid.initialize({
       startOnLoad: false,
       securityLevel: "antiscript", // permite enlaces click sin ejecutar scripts
@@ -43,7 +51,15 @@
       b.contenedor.innerHTML = "";
       b.contenedor.textContent = b.fuente;
     });
-    window.mermaid.run({ nodes: bloques.map(function (b) { return b.contenedor; }) });
+    return window.mermaid.run({ nodes: bloques.map(function (b) { return b.contenedor; }) });
+  }
+
+  // Si la biblioteca no carga, se vuelve a mostrar el código fuente del diagrama.
+  function mostrarFuentes() {
+    bloques.forEach(function (b) { b.contenedor.remove(); });
+    document.querySelectorAll("pre.mermaid-fuente").forEach(function (pre) {
+      pre.classList.remove("mermaid-fuente");
+    });
   }
 
   function cargarBiblioteca(listo) {
@@ -51,6 +67,7 @@
     var script = document.createElement("script");
     script.src = raiz + "js/mermaid.min.js";
     script.onload = listo;
+    script.onerror = mostrarFuentes;
     document.head.appendChild(script);
   }
 
