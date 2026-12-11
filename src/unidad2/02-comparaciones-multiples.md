@@ -107,6 +107,13 @@ El asterisco indica diferencia significativa al 5 %. Los tres métodos coinciden
 | Convección | 12.200 | b |
 | Solar | 14.667 | c |
 
+La Figura 2.2 presenta la misma agrupación sobre la recta de las medias. La barra bajo túnel y convección une las dos medias que no difieren; la escala del HSD permite comparar a ojo cada distancia entre medias con la diferencia mínima que la prueba de Tukey exige.
+
+<figure class="figura">
+<img src="../img/unidad2/tukey-agrupacion.svg" alt="Recta con las cuatro medias de humedad: infrarrojo 10.233, túnel 12.000, convección 12.200 y solar 14.667. Bajo túnel y convección una barra los une con la letra b; infrarrojo lleva la letra a y solar la c. Abajo, un segmento de referencia de longitud HSD = 0.929." width="680">
+<figcaption><strong>Figura 2.2.</strong> Agrupación de Tukey del Ejemplo 2.1. Las medias unidas por una barra no difieren significativamente al 5 %; el segmento inferior mide el HSD. Generada con <code>graficas/u2_tukey.py</code>.</figcaption>
+</figure>
+
 Con la prueba de Dunnett y el secado solar como control, los tres métodos nuevos reducen significativamente la humedad residual (las tres diferencias superan 0.843).
 
 **Conclusión práctica.** El secado por infrarrojo produce la menor humedad residual, en promedio 4.4 puntos porcentuales menos que el secado solar. La elección final debe considerar también el costo y la calidad sensorial del producto, que este experimento no midió.

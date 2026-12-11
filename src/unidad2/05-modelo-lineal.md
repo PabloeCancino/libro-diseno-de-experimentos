@@ -133,6 +133,13 @@ Las medias de tratamiento son 3, 6 y 9, y la gran media es 6. Las proyecciones s
 
 Los tres vectores suman \\(\mathbf{Y}\\) y son ortogonales dos a dos; por ejemplo, el producto interno de los dos últimos es \\(3 - 3 + 0 + 0 - 3 + 3 = 0\\). Sus normas al cuadrado dan \\(SC\_{Trat} = 36\\) y \\(SC\_E = 6\\), y \\(SC\_T = 42\\) es la norma al cuadrado de \\(\mathbf{Y} - 6\cdot\mathbf{1}\_6 = (-4, -2, -1, 1, 2, 4)^{\top}\\). Las trazas de los proyectores son \\(1\\), \\(2\\) y \\(3\\), los grados de libertad de la media, los tratamientos y el error. El estadístico es \\(F\_0 = (36/2)/(6/3) = 9\\).
 
+La Figura 2.6 dibuja la descomposición del vector centrado \\(\mathbf{Y} - \bar{Y}\_{\cdot\cdot}\mathbf{1}\_6\\). Su proyección sobre el subespacio de los tratamientos es \\((\mathbf{P} - \mathbf{P}\_1)\mathbf{Y}\\), y lo que sobra, el residuo, sale perpendicular a ese subespacio. Las tres flechas forman un triángulo rectángulo, y el teorema de Pitágoras aplicado a él es la identidad \\(42 = 36 + 6\\).
+
+<figure class="figura">
+<img src="../img/unidad2/anova-proyeccion.svg" alt="Esquema de un triángulo rectángulo apoyado en un plano. Desde el origen, una flecha azul sobre el plano representa (P − P1)Y, con norma al cuadrado 36; desde su punta sube una flecha naranja perpendicular al plano, (I − P)Y, con norma al cuadrado 6; la hipotenusa negra va del origen a Y menos la gran media, con norma al cuadrado 42." width="680">
+<figcaption><strong>Figura 2.6.</strong> El análisis de varianza del Ejemplo 2.4 como proyección ortogonal. El plano representa el subespacio de los tratamientos ortogonal a \(\mathbf{1}\); las longitudes de las flechas son proporcionales a \(6\), \(\sqrt{6}\) y \(\sqrt{42}\). Generada con <code>graficas/u2_proyeccion.py</code>.</figcaption>
+</figure>
+
 ## 2.5.6 Alcance del enfoque
 
 Nada de lo anterior es exclusivo del diseño completamente al azar. En cada diseño del curso, la tabla de análisis de varianza corresponde a una descomposición de \\(\mathbb{R}^N\\) en subespacios ortogonales, uno por fuente de variación, cuyas dimensiones son los grados de libertad: bloques y tratamientos en la Unidad 3, efectos principales e interacciones en las Unidades 4 y 5. Cuando el diseño es **balanceado**, esos subespacios son ortogonales y las sumas de cuadrados no dependen del orden en que se agregan los términos al modelo. Cuando no lo es, los subespacios dejan de ser ortogonales y aparecen las sumas de cuadrados de tipo I, II y III que reportan los programas, que responden a preguntas distintas (Ejercicio 7 de la Unidad 4). Esta es la razón matemática de la recomendación, repetida a lo largo del libro, de planear experimentos balanceados.

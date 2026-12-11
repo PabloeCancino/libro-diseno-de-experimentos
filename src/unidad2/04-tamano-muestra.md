@@ -55,6 +55,13 @@ Con \\(k = 4\\), el parámetro de no centralidad es \\(\lambda = n(1)^2/(2 \time
 
 Se necesitan \\(n = 9\\) charolas por método, 36 en total. Note que el experimento original, con \\(n = 6\\), solo tenía una probabilidad de 0.59 de detectar una diferencia de un punto; si detectó diferencias fue porque las reales eran mucho mayores.
 
+La Figura 2.5 muestra la curva completa. La potencia crece rápido al principio y cada vez más despacio: de \\(n = 2\\) a \\(n = 6\\) gana 0.46, y de \\(n = 9\\) a \\(n = 15\\) solo 0.16, que son los rendimientos decrecientes del Corolario 1.2.
+
+<figure class="figura">
+<img src="../img/unidad2/potencia-replicas.svg" alt="Curva creciente y cóncava de la potencia contra el número de réplicas por método, de n = 2 (0.13) a n = 15 (0.98). Una línea horizontal marca 0.80. El punto n = 6, el experimento original, tiene potencia 0.594; el punto n = 9 es el primero que supera 0.80, con 0.818." width="640">
+<figcaption><strong>Figura 2.5.</strong> Potencia de la prueba \(F\) del Ejemplo 2.3 contra el número de réplicas por método (\(k = 4\), \(\sigma^2 = 0.35\), \(D = 1\), \(\alpha = 0.05\)). Generada con <code>graficas/u2_potencia.py</code>.</figcaption>
+</figure>
+
 ```python
 import scipy.stats as st
 
