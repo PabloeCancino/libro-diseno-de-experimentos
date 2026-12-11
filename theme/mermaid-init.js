@@ -25,17 +25,18 @@
       contenedor.textContent = fuente;
       pre.classList.add("mermaid-fuente");
       pre.insertAdjacentElement("afterend", contenedor);
-      bloques.push({ contenedor: contenedor, fuente: fuente });
+      bloques.push({ pre: pre, contenedor: contenedor, fuente: fuente });
     });
     return bloques.length > 0;
   }
 
   // Los dibujos se encadenan: si el lector cambia de tema dos veces seguidas,
   // el segundo espera al primero y el resultado final corresponde al tema vigente.
+  // Si un dibujo falla, se atiende el error y la cola sigue disponible.
   var cola = Promise.resolve();
 
   function dibujar() {
-    cola = cola.then(dibujarAhora, dibujarAhora);
+    cola = cola.then(dibujarAhora).catch(mostrarFuentesFallidas);
   }
 
   function dibujarAhora() {
@@ -47,11 +48,25 @@
       flowchart: { htmlLabels: true, curve: "basis" },
     });
     bloques.forEach(function (b) {
+      b.contenedor.hidden = false;
+      b.pre.classList.add("mermaid-fuente");
       b.contenedor.removeAttribute("data-processed");
       b.contenedor.innerHTML = "";
       b.contenedor.textContent = b.fuente;
     });
     return window.mermaid.run({ nodes: bloques.map(function (b) { return b.contenedor; }) });
+  }
+
+  // Si Mermaid no pudo dibujar un diagrama (por ejemplo, por un error de
+  // sintaxis), ese diagrama vuelve a mostrar su código fuente; los demás quedan.
+  function mostrarFuentesFallidas(error) {
+    bloques.forEach(function (b) {
+      var svg = b.contenedor.querySelector("svg");
+      var fallo = !svg || svg.getAttribute("aria-roledescription") === "error";
+      b.contenedor.hidden = fallo;
+      if (fallo) b.pre.classList.remove("mermaid-fuente");
+    });
+    if (window.console) console.warn("Mermaid no pudo dibujar un diagrama:", error);
   }
 
   // Si la biblioteca no carga, se vuelve a mostrar el código fuente del diagrama.
